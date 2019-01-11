@@ -11,3 +11,23 @@
 * 工具：工具页面主要包含了UI框架中所有辅助工具的使用Demo样例，在`"com.xuexiang.xuidemo.fragment.utils"`包下，[点击查看](https://github.com/xuexiangjys/XUI/tree/master/app/src/main/java/com/xuexiang/xuidemo/fragment/utils)。
 
 * 拓展：扩展页面主要包含了功能比较复杂的第三方UI组件集成Demo样例，在`"com.xuexiang.xuidemo.fragment.expands"`包下，[点击查看](https://github.com/xuexiangjys/XUI/tree/master/app/src/main/java/com/xuexiang/xuidemo/fragment/expands)
+
+项目结构如下图：
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/project_structure.png)
+
+### Demo下载
+
+> 演示程序大概18M（主要是demo中集成了一个小视频拍摄的库比较大，大约13M左右，而XUI库目前只有644k大小），项目比较大，推荐使用蒲公英下载。
+
+#### 蒲公英下载
+
+[![蒲公英](https://img.shields.io/badge/downloads-蒲公英-blue.svg)](https://www.pgyer.com/XUIDemo)
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/download_pugongying.png)
+
+#### Github下载
+
+[![Github](https://img.shields.io/badge/downloads-Github-blue.svg)](https://github.com/xuexiangjys/XUI/blob/master/apk/xuidemo.apk?raw=true)
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/download_github.png)
