@@ -159,13 +159,13 @@ pet_enableIconAlpha | boolean | false | 图标是否设置透明度
 
 ```
 <com.xuexiang.xui.widget.edittext.ValidatorEditText
-        style="@style/EditText.Normal"
-        android:layout_width="300dp"
-        android:layout_margin="10dp"
-        android:singleLine="true"
-        app:vet_tipPosition="top"
-        app:vet_regexp="@string/regexp_number_only"
-        app:vet_errorMessage="@string/tip_number_only_error_message"/>
+    style="@style/EditText.Normal"
+    android:layout_width="300dp"
+    android:layout_margin="10dp"
+    android:singleLine="true"
+    app:vet_tipPosition="top"
+    app:vet_regexp="@string/regexp_number_only"
+    app:vet_errorMessage="@string/tip_number_only_error_message"/>
 ```
 
 * 属性表: (ValidatorEditText)

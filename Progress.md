@@ -4,6 +4,37 @@
 
 * 演示效果
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/materialprogressbar.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.progress.materialprogressbar.MaterialProgressBar
+    style="@style/Widget.MaterialProgressBar.ProgressBar.Horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:progress="30"
+    android:secondaryProgress="60"
+    app:mpb_progressStyle="horizontal" />
+        
+        
+<com.xuexiang.xui.widget.progress.materialprogressbar.MaterialProgressBar
+    style="@style/Widget.MaterialProgressBar.ProgressBar.Small"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="right|bottom"
+    android:indeterminate="true" />
+        
+<com.xuexiang.xui.widget.progress.materialprogressbar.MaterialProgressBar
+    android:id="@+id/normal_background_progress"
+    style="@style/Widget.MaterialProgressBar.ProgressBar"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="end|bottom"
+    android:indeterminate="false"
+    app:mpb_showProgressBackground="true" />
+```
+
 * 属性表: (MaterialProgressBar)
 
 属性名 | 类型 | 默认值 | 备注
@@ -26,6 +57,18 @@ mpb_indeterminateTintMode | enum | / | 不确定进度的进度条色调的叠�
 ### LoadingView
 
 > 环形Loading加载控件，可自定义loading的样式效果。有圆弧旋转loading控件（ARCLoadingView），旋转加载动画控件（RotateLoadingView），自定义加载布局（LoadingViewLayout）。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.progress.loading.ARCLoadingView
+    android:id="@+id/arc_loading"
+    android:layout_width="120dp"
+    android:layout_height="120dp"
+    android:layout_margin="20dp"
+    app:lv_auto="false"
+    app:lv_has_icon="false" />
+```
 
 * 属性表: (LoadingView)【ARCLoadingView、RotateLoadingView】
 
@@ -51,6 +94,19 @@ lvl_message | string | “数据加载中...” | loading提示信息
 ### MiniLoadingView
 
 > 极简的迷你loading组件。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/miniloadingview.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.progress.loading.MiniLoadingView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="40dp" />
+```
 
 * 属性表: (MiniLoadingView)
 

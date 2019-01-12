@@ -50,11 +50,11 @@ rb_radiusBottomRight | dimension | 0 | 圆角弧度
 
 ```
 <com.xuexiang.xui.widget.button.shadowbutton.ShadowButton
-        android:layout_width="64dp"
-        android:layout_height="64dp"
-        android:layout_margin="16dp"
-        android:background="@mipmap/ic_launcher"
-        app:sb_radius="6dp" />
+    android:layout_width="64dp"
+    android:layout_height="64dp"
+    android:layout_margin="16dp"
+    android:background="@mipmap/ic_launcher"
+    app:sb_radius="6dp" />
 ```
 
 * 属性表:(ShadowButton)
@@ -125,11 +125,11 @@ textSelectedTextColor | color | Color.TRANSPARENT | 按钮的文字点击时的�
 
 ```
 <com.xuexiang.xui.widget.button.CountDownButton
-        android:id="@+id/bt_countdown4"
-        style="@style/Button.Blue"
-        android:layout_marginLeft="20dp"
-        android:layout_marginTop="10dp"
-        android:text="获取验证码" />
+    android:id="@+id/bt_countdown4"
+    style="@style/Button.Blue"
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="10dp"
+    android:text="获取验证码" />
 ```
 
 * 属性表: (CountDownButton)
@@ -155,18 +155,18 @@ cdbt_enableCountDown | boolean | true | 倒计时是否可用
 
 ```
 <com.xuexiang.xui.widget.button.switchbutton.SwitchButton
-        android:id="@+id/sb_ios"
-        style="@style/SwitchButtonStyle"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:swb_animationDuration="300"
-        app:swb_backDrawable="@drawable/ios_back_drawable"
-        app:swb_thumbDrawable="@drawable/ios_thumb_selector"
-        app:swb_thumbMarginBottom="-8dp"
-        app:swb_thumbMarginLeft="-5dp"
-        app:swb_thumbMarginRight="-5dp"
-        app:swb_thumbMarginTop="-2.5dp"
-        app:swb_thumbRangeRatio="1.4" />
+    android:id="@+id/sb_ios"
+    style="@style/SwitchButtonStyle"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:swb_animationDuration="300"
+    app:swb_backDrawable="@drawable/ios_back_drawable"
+    app:swb_thumbDrawable="@drawable/ios_thumb_selector"
+    app:swb_thumbMarginBottom="-8dp"
+    app:swb_thumbMarginLeft="-5dp"
+    app:swb_thumbMarginRight="-5dp"
+    app:swb_thumbMarginTop="-2.5dp"
+    app:swb_thumbRangeRatio="1.4" />
 ```
 
 * 属性表: (SwitchButton)

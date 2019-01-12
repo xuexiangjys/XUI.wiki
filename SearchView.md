@@ -6,6 +6,41 @@
 
 * 演示效果
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/materialsearchview.png)
+
+* 使用案例
+
+```
+mSearchView.setVoiceSearch(false);
+mSearchView.setEllipsize(true);
+mSearchView.setSuggestions(getResources().getStringArray(R.array.query_suggestions));
+mSearchView.setOnQueryTextListener(new MaterialSearchView.OnQueryTextListener() {
+    @Override
+    public boolean onQueryTextSubmit(String query) {
+        SnackbarUtils.Long(mSearchView, "Query: " + query).show();
+        return false;
+    }
+
+    @Override
+    public boolean onQueryTextChange(String newText) {
+        //Do some magic
+        return false;
+    }
+});
+mSearchView.setOnSearchViewListener(new MaterialSearchView.SearchViewListener() {
+    @Override
+    public void onSearchViewShown() {
+        //Do some magic
+    }
+
+    @Override
+    public void onSearchViewClosed() {
+        //Do some magic
+    }
+});
+mSearchView.setSubmitOnClick(true);
+```
+
 * 属性表: (MaterialSearchView)
 
 属性名 | 类型 | 默认值 | 备注
