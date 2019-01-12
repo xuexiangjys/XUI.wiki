@@ -2,6 +2,28 @@
 
 > 标题栏，可自定义标题的样式，支持主标题和副标题，支持左右两侧文字或图标设置。可动态加载也可以静态加载，提供了TitleUtils方便调用。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/actionbar.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.actionbar.TitleBar
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5dp"
+    android:background="@color/xui_config_color_titlebar"
+    app:tb_barHeight="65dp"
+    app:tb_dividerColor="@color/xui_config_color_red"
+    app:tb_leftImageResource="@drawable/icon_back_white"
+    app:tb_leftText="回退"
+    app:tb_sideTextPadding="20dp"
+    app:tb_actionPadding="20dp"
+    app:tb_subTitleText="这是副标题"
+    app:tb_titleText="这是一个Title" />
+```
+
 * 属性表:(TitleBar)
 
 属性名 | 类型 | 默认值 | 备注
@@ -23,3 +45,4 @@ tb_leftText | string | / | 左侧的文字
 tb_titleText | string | / | 标题的文字
 tb_subTitleText | string | / | 副标题的文字
 tb_dividerColor | color | Color.TRANSPARENT | 分割线的颜色
+
