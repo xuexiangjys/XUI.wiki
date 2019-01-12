@@ -6,6 +6,21 @@
 
 > MaterialSpinner本质上是TextView + PopupWindow，而MaterialEditSpinner是EditText + PopupWindow的组合。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/materialspinner.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.spinner.materialspinner.MaterialSpinner
+    style="@style/Material.SpinnerStyle"
+    android:layout_marginLeft="40dp"
+    android:layout_marginTop="?attr/xui_config_content_spacing_vertical"
+    android:enabled="false"
+    app:ms_entries="@array/sort_mode_entry" />
+```
+
 * 属性表: (MaterialSpinner)
 
 属性名 | 类型 | 默认值 | 备注
@@ -45,6 +60,20 @@ ms_in_dialog | boolean | false | 是否使用在dialog中
 
 * 演示效果
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/editspinner.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.spinner.editspinner.EditSpinner
+    android:id="@+id/editSpinner"
+    android:layout_width="200dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:layout_marginLeft="20dp"
+    app:es_entries="@array/sort_mode_entry"
+    app:es_hint="@string/lab_please_select"/>
+```
 
 * 属性表: (EditSpinner)
 

@@ -6,6 +6,24 @@
 
 * 演示效果
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/tabcontrolview.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.tabbar.TabControlView
+    android:id="@+id/tcv_select"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:tcv_defaultSelection="0"/>
+    
+<com.xuexiang.xui.widget.tabbar.MultiTabControlView
+    android:id="@+id/tcv_multi_select"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:tcv_defaultSelection="0"/>    
+```
+
 * 属性表: (TabControlView)
 
 属性名 | 类型 | 默认值 | 备注
@@ -23,6 +41,7 @@ tcv_stretch | boolean | false | 是否伸展开，填充整个父布局
 tcv_defaultSelection | integer | -1 | 默认选中项的索引
 
 #### 常用方法
+
 * 设置选项卡中展示和选中的内容集合：setItems(String[] itemArray, String[] valueArray)
 * 设置默认选中项：setDefaultSelection(int defaultSelection)
 * 设置选项卡选中状态变化监听：setOnTabSelectionChangedListener(OnTabSelectionChangedListener listener)
@@ -30,6 +49,28 @@ tcv_defaultSelection | integer | -1 | 默认选中项的索引
 ### EasyIndicator
 
 > 极简的横向Tab指示器，和ViewPager结合使用，可快速实现页面切换。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/easyindicator.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.tabbar.EasyIndicator
+    android:id="@+id/easy_indicator"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:indicator_bottom_height="3dp"
+    app:indicator_height="42dp"
+    app:indicator_isBottom_line="true"
+    app:indicator_textSize="14sp"
+    app:indicator_width="0dp" />
+    
+mEasyIndicator.setTabTitles(ContentPage.getPageNames());
+mEasyIndicator.setViewPager(mViewPager, mPagerAdapter);    
+    
+```
 
 * 属性表: (EasyIndicator)
 
@@ -50,14 +91,29 @@ indicator_line_color | color | R.attr.colorAccent | 指示器指示线的颜色
 indicator_vertical_line_color | color | R.attr.xui_config_color_separator_dark | 指示器垂直分割线的颜色
 indicator_isBottom_line | boolean | true | 是否显示底部指示器
 
-```
-mEasyIndicator.setTabTitles(ContentPage.getPageNames());
-mEasyIndicator.setViewPager(mViewPager, mPagerAdapter);
-```
-
 ### TabSegment
 
 > 用于横向多个Tab的布局，可以灵活配置Tab的样式
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/tabsegment.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.tabbar.TabSegment
+    android:id="@+id/tabSegment"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:background="@drawable/bg_tab_panel"/>
+ 
+for (String page : pages) {
+    mTabSegment.addTab(new TabSegment.Tab(page));
+}
+mTabSegment.setupWithViewPager(mContentViewPager, false);
+mTabSegment.setMode(TabSegment.MODE_FIXED);
+```
 
 * 属性表: (TabSegment)
 
@@ -72,31 +128,28 @@ ts_space | dimension | 10dp | tab间的空隙
 ts_icon_position | enum | left | 图标的位置
 ts_typeface_provider | string | / | 文字的样式
 
-```
-for (String page : pages) {
-    mTabSegment.addTab(new TabSegment.Tab(page));
-}
-mTabSegment.setupWithViewPager(mContentViewPager, false);
-mTabSegment.setMode(TabSegment.MODE_FIXED);
-```
 
 ### VerticalTabLayout
 
 > 用于纵向的多个Tab的布局，支持自定义样式，可支持消息小红点的设置。
 
-* 属性表: (VerticalTabLayout)
+* 演示效果
 
-属性名 | 类型 | 默认值 | 备注
-:-|:-:|:-:|:-
-vtl_indicator_color | color | R.attr.colorAccent | 指示器的颜色
-vtl_indicator_width | dimension | 3dp | 指示器的宽度
-vtl_indicator_corners | dimension | 0 | 指示器圆角角度
-vtl_indicator_gravity | enum | left | 指示器的对齐方式
-vtl_tab_margin | dimension | 0 | tab间的空隙
-vtl_tab_mode | enum | fixed | tab的模式
-vtl_tab_height | dimension | -2(WRAP_CONTENT) | tab的高度
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/verticaltablayout.png)
+
+* 使用案例
 
 ```
+<com.xuexiang.xui.widget.tabbar.VerticalTabLayout
+    android:id="@+id/tab_layout0"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:background="#369DE3"
+    android:visibility="visible"
+    app:vtl_indicator_color="@color/xui_config_color_white"
+    app:vtl_tab_mode="fixed" />
+    
 tabLayout2.setupWithViewPager(mViewPager);
 tabLayout2.setTabBadge(2, -1);
 tabLayout2.setTabBadge(8, -1);
@@ -110,5 +163,17 @@ tabLayout2.getTabAt(3)
                     badge.setBadgeNumber(-1).stroke(0xFFFFFFFF,1,true);
                 }
             }
-        }).build());
+        }).build());    
 ```
+
+* 属性表: (VerticalTabLayout)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+vtl_indicator_color | color | R.attr.colorAccent | 指示器的颜色
+vtl_indicator_width | dimension | 3dp | 指示器的宽度
+vtl_indicator_corners | dimension | 0 | 指示器圆角角度
+vtl_indicator_gravity | enum | left | 指示器的对齐方式
+vtl_tab_margin | dimension | 0 | tab间的空隙
+vtl_tab_mode | enum | fixed | tab的模式
+vtl_tab_height | dimension | -2(WRAP_CONTENT) | tab的高度
