@@ -9,3 +9,19 @@
 * [项目简介](https://github.com/xuexiangjys/XUI/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
 * [如何引用](https://github.com/xuexiangjys/XUI/wiki/%E5%A6%82%E4%BD%95%E5%BC%95%E7%94%A8)
 * [演示Demo](https://github.com/xuexiangjys/XUI/wiki/%E6%BC%94%E7%A4%BADemo%E4%BB%8B%E7%BB%8D)
+
+## 组件使用
+
+* [ActionBar](https://github.com/xuexiangjys/XUI/wiki/ActionBar)
+* [Banner](https://github.com/xuexiangjys/XUI/wiki/Banner)
+* [Button](https://github.com/xuexiangjys/XUI/wiki/Button)
+* [Dialog](https://github.com/xuexiangjys/XUI/wiki/Dialog)
+* [EditText](https://github.com/xuexiangjys/XUI/wiki/EditText)
+* [FlowLayout](https://github.com/xuexiangjys/XUI/wiki/FlowLayout)
+* [GuidView](https://github.com/xuexiangjys/XUI/wiki/GuidView)
+* [PopupWindow](https://github.com/xuexiangjys/XUI/wiki/PopupWindow)
+* [Progress](https://github.com/xuexiangjys/XUI/wiki/Progress)
+* [SearchView](https://github.com/xuexiangjys/XUI/wiki/SearchView)
+* [Spinner](https://github.com/xuexiangjys/XUI/wiki/Spinner)
+* [StateLayout](https://github.com/xuexiangjys/XUI/wiki/StateLayout)
+* [TabBar](https://github.com/xuexiangjys/XUI/wiki/TabBar)
