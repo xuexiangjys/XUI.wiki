@@ -1,5 +1,41 @@
 > Android轮播控件。支持自定义轮播样式，轮播布局可自定义，目前提供SimpleImageBanner（图片）、SimpleTextBanner（文字）、SimpleGuideBanner（引导页）三种样式的轮播控件。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/banner.gif)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.banner.widget.banner.SimpleImageBanner
+        android:id="@+id/sib_the_most_comlex_usage"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:bb_barColor="#88000000"
+        app:bb_barPaddingBottom="5dp"
+        app:bb_barPaddingLeft="10dp"
+        app:bb_barPaddingRight="10dp"
+        app:bb_barPaddingTop="5dp"
+        app:bb_delay="2"
+        app:bb_indicatorCornerRadius="3dp"
+        app:bb_indicatorGap="8dp"
+        app:bb_indicatorGravity="RIGHT"
+        app:bb_indicatorHeight="6dp"
+        app:bb_indicatorSelectColor="#ffffff"
+        app:bb_indicatorStyle="CORNER_RECTANGLE"
+        app:bb_indicatorUnselectColor="#88ffffff"
+        app:bb_indicatorWidth="6dp"
+        app:bb_isAutoScrollEnable="true"
+        app:bb_isBarShowWhenLast="true"
+        app:bb_isIndicatorShow="true"
+        app:bb_isLoopEnable="true"
+        app:bb_isTitleShow="true"
+        app:bb_period="10"
+        app:bb_scale="0.5625"
+        app:bb_textColor="#ffffff"
+        app:bb_textSize="13.5sp" />
+```
+
 * 属性表:(BaseBanner)
 
 属性名 | 类型 | 默认值 | 备注

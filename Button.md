@@ -4,6 +4,26 @@
 
 > 圆角按钮，使按钮能方便地指定圆角、边框颜色、边框粗细、背景色。因为该控件的圆角采用View 的background 实现, 所以与原生的 android:background有冲突。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/roundbutton.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.roundbutton.RoundButton
+        style="@style/RoundButton.Auto"
+        android:layout_marginTop="20dp"
+        android:text="默认圆角大小" />
+        
+<com.xuexiang.xui.widget.button.roundbutton.RoundButton
+        style="@style/RoundButton.Auto"
+        android:layout_marginTop="20dp"
+        android:text="自定义样式"
+        android:textColor="@color/xui_default_round_btn_white_text"
+        app:rb_backgroundColor="@color/xui_round_btn_green_bg"
+        app:rb_borderColor="@color/xui_round_btn_green_bg" />
+```
 * 属性表:(RoundButton)
 
 属性名 | 类型 | 默认值 | 备注
@@ -22,6 +42,21 @@ rb_radiusBottomRight | dimension | 0 | 圆角弧度
 
 > 可设置背景阴影样式的按钮。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/shadowbutton.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.shadowbutton.ShadowButton
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_margin="16dp"
+        android:background="@mipmap/ic_launcher"
+        app:sb_radius="6dp" />
+```
+
 * 属性表:(ShadowButton)
 
 属性名 | 类型 | 默认值 | 备注
@@ -39,6 +74,26 @@ sb_shape_type | enum | rectangle（round） | 按钮的形状
 ### ButtonView
 
 > 无需任何xml资源文件，便可非常方便地配置按钮的样式。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/buttonview.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.ButtonView 
+    style="@style/ButtonView.Blue"
+    android:layout_margin="20dp"/>
+
+<com.xuexiang.xui.widget.button.ButtonView 
+    style="@style/ButtonView.Green"
+    android:layout_margin="20dp"/>
+
+<com.xuexiang.xui.widget.button.ButtonView 
+    style="@style/ButtonView.Gray"
+    android:layout_margin="20dp"/>
+```
 
 * 属性表:(ButtonView)
 
@@ -62,6 +117,21 @@ textSelectedTextColor | color | Color.TRANSPARENT | 按钮的文字点击时的�
 
 > 自带倒计时的按钮。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/countdownbutton.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.CountDownButton
+        android:id="@+id/bt_countdown4"
+        style="@style/Button.Blue"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="10dp"
+        android:text="获取验证码" />
+```
+
 * 属性表: (CountDownButton)
 
 属性名 | 类型 | 默认值 | 备注
@@ -76,6 +146,28 @@ cdbt_enableCountDown | boolean | true | 倒计时是否可用
 ### SwitchButton
 
 > 滑块开关，支持自定义滑动样式，默认提供Material Design和ios风格的样式。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/switchbutton.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.switchbutton.SwitchButton
+        android:id="@+id/sb_ios"
+        style="@style/SwitchButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:swb_animationDuration="300"
+        app:swb_backDrawable="@drawable/ios_back_drawable"
+        app:swb_thumbDrawable="@drawable/ios_thumb_selector"
+        app:swb_thumbMarginBottom="-8dp"
+        app:swb_thumbMarginLeft="-5dp"
+        app:swb_thumbMarginRight="-5dp"
+        app:swb_thumbMarginTop="-2.5dp"
+        app:swb_thumbRangeRatio="1.4" />
+```
 
 * 属性表: (SwitchButton)
 
