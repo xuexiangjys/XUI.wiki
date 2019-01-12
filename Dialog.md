@@ -6,6 +6,8 @@
 
 * 简单的提示性对话框
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_1.png)
+
 ```
 new MaterialDialog.Builder(getContext())
         .iconRes(R.drawable.icon_tip)
@@ -18,7 +20,11 @@ new MaterialDialog.Builder(getContext())
 DialogLoader.getInstance().showTipDialog(...);        
 ```
 
+
 * 简单的确认对话框
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_2.png)
+
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -32,6 +38,9 @@ DialogLoader.getInstance().showConfirmDialog(...);
 ```
 
 * 简单带输入的对话框
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_3.png)
+
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -60,6 +69,9 @@ DialogLoader.getInstance().showInputDialog(...);
 
 * 菜单型对话框
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_4.png)
+
+
 ```
 new MaterialDialog.Builder(getContext())
         .title(R.string.tip_options)
@@ -72,6 +84,9 @@ DialogLoader.getInstance().showContextMenuDialog(...);
 ```
 
 * 单选对话框
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_5.png)
+
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -92,6 +107,9 @@ DialogLoader.getInstance().showSingleChoiceDialog(...);
 ```
 
 * 多选对话框
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_6.png)
+
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -114,6 +132,9 @@ new MaterialDialog.Builder(getContext())
 
 
 * 水平有进度的进度条对话框
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_7.png)
+
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -138,6 +159,9 @@ new MaterialDialog.Builder(getContext())
 
 * 环形无进度的进度条对话框
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_8.png)
+
+
 ```
 new MaterialDialog.Builder(getContext())
         .iconRes(R.drawable.icon_sex_man)
@@ -150,7 +174,43 @@ new MaterialDialog.Builder(getContext())
         .show();
 ```
 
+* 带图标条目的Dialog
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_9.png)
+
+```
+List<MaterialSimpleListItem> list = new ArrayList<>();
+list.add(new MaterialSimpleListItem.Builder(getContext())
+        .content(R.string.lab_edit)
+        .icon(R.drawable.icon_edit)
+        .iconPaddingDp(8)
+        .build());
+list.add(new MaterialSimpleListItem.Builder(getContext())
+        .content(R.string.lab_add)
+        .icon(R.drawable.icon_add)
+        .build());
+list.add(new MaterialSimpleListItem.Builder(getContext())
+        .content(R.string.lab_delete)
+        .icon(R.drawable.icon_delete)
+        .build());
+list.add(new MaterialSimpleListItem.Builder(getContext())
+        .content(R.string.lab_update)
+        .icon(R.drawable.icon_update)
+        .iconPaddingDp(8)
+        .build());
+final MaterialSimpleListAdapter adapter = new MaterialSimpleListAdapter(list)
+        .setOnItemClickListener(new MaterialSimpleListAdapter.OnItemClickListener() {
+            @Override
+            public void onMaterialListItemSelected(MaterialDialog dialog, int index, MaterialSimpleListItem item) {
+                ToastUtils.toast(item.getContent().toString());
+            }
+        });
+new MaterialDialog.Builder(getContext()).adapter(adapter, null).show();
+```
+
 * 自定义对话框
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_10.png)
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -219,6 +279,8 @@ DialogLoader.getInstance().setIDialogStrategy(...);
 
 #### List形式
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/bottomsheet_list.png)
+
 ```
 new BottomSheet.BottomListSheetBuilder(getActivity())
         .addItem("Item 1")
@@ -236,6 +298,8 @@ new BottomSheet.BottomListSheetBuilder(getActivity())
 ```
 
 #### Grid形式
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/bottomsheet_grid.png)
 
 ```
 BottomSheet.BottomGridSheetBuilder builder = new BottomSheet.BottomGridSheetBuilder(getActivity());
@@ -258,6 +322,18 @@ BottomSheet.BottomGridSheetBuilder builder = new BottomSheet.BottomGridSheetBuil
 ### LoadingDialog
 
 > 自定义的loading对话框，支持更新提示信息，修改图标配置，旋转速度等。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_loading.png)
+
+* 使用案例
+
+```
+mLoadingDialog = WidgetUtils.getLoadingDialog(getContext())
+            .setIconScale(0.4F)
+            .setLoadingSpeed(8);
+```
 
 #### 常用方法
 
