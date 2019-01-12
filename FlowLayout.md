@@ -7,6 +7,19 @@
 
 * 演示效果
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/flowlayout.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.flowlayout.FlowTagLayout
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_margin="10dp"
+        app:ftl_check_mode="multi"
+        app:ftl_entries="@array/tags_values"
+        app:ftl_selecteds="@array/tags_selects_values"/>
+```
 
 * 属性表: (FlowTagLayout)
 

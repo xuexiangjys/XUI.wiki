@@ -4,6 +4,27 @@
 
 > 遵循谷歌Material Design设计风格的输入框，功能强大，支持清除按钮、长度校验、悬浮提示、出错提示、样式自定义、自定义校验规则，自动校验等。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/materialedittext.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.edittext.materialedittext.MaterialEditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Floating Label"
+        app:met_floatingLabel="normal" />
+        
+<com.xuexiang.xui.widget.edittext.materialedittext.MaterialEditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Custom Floating Label Text"
+        app:met_floatingLabel="normal"
+        app:met_floatingLabelText="Label" />
+```
+
 * 属性表: (MaterialEditText)
 
 属性名 | 类型 | 默认值 | 备注
@@ -41,6 +62,28 @@ met_checkCharactersCountAtBeginning | boolean | true | 是否在文字显示的�
 
 > 轻量级的带清除功能的输入框。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/clearbutton.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.edittext.ClearEditText
+    android:id="@+id/clearEditText"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp" />
+
+<com.xuexiang.xui.widget.edittext.ClearEditText
+    android:id="@+id/clearEditText1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cet_clearIcon="@drawable/icon_clear"
+    app:cet_clearIconSize="@dimen/default_clear_icon_size"
+    android:layout_margin="5dp" />
+```
+
 * 属性表: (ClearEditText)
 
 属性名 | 类型 | 默认值 | 备注
@@ -51,6 +94,48 @@ cet_clearIconSize | dimension | 0 | 清除按钮的图片尺寸
 ### PasswordEditText
 
 > 支持密码显示隐藏的输入框。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/passwordedittext.png)
+
+* 使用案例
+
+```
+<android.support.design.widget.TextInputLayout
+    android:id="@+id/input_layout_password"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp"
+    android:layout_marginTop="16dp"
+    android:gravity="start"
+    android:textAlignment="viewStart">
+
+    <com.xuexiang.xui.widget.edittext.PasswordEditText
+        android:id="@+id/input_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:hint="输入密码"
+        android:inputType="textPassword"
+        android:textAlignment="viewStart"
+        app:pet_enableIconAlpha="true" />
+</android.support.design.widget.TextInputLayout>
+
+<com.xuexiang.xui.widget.edittext.PasswordEditText
+    android:id="@+id/input_password2"
+    fontPath="fonts/Roboto-Thin.ttf"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp"
+    android:layout_marginTop="8dp"
+    android:gravity="start"
+    android:hint="重复密码"
+    android:inputType="textPassword"
+    android:textAlignment="viewStart"
+    app:pet_enableIconAlpha="true"
+    app:pet_hoverShowsPw="true" />
+```
 
 * 属性表: (PasswordEditText)
 
@@ -65,6 +150,23 @@ pet_enableIconAlpha | boolean | false | 图标是否设置透明度
 ### ValidatorEditText
 
 > 可自动验证的输入框，支持自定义校验规则。可支持自定义错误提示。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/validatoredittext.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.edittext.ValidatorEditText
+        style="@style/EditText.Normal"
+        android:layout_width="300dp"
+        android:layout_margin="10dp"
+        android:singleLine="true"
+        app:vet_tipPosition="top"
+        app:vet_regexp="@string/regexp_number_only"
+        app:vet_errorMessage="@string/tip_number_only_error_message"/>
+```
 
 * 属性表: (ValidatorEditText)
 

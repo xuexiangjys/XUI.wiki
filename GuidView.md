@@ -19,6 +19,33 @@
 
 * 演示效果
 
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/guidecaseview.gif)
+
+* 使用案例
+
+```
+new GuideCaseView.Builder(getActivity())
+        .picture(R.drawable.img_guidecaseview_gain_speed_gesture)
+        .build()
+        .show();
+        
+new GuideCaseView.Builder(getActivity())
+        .focusOn(view)
+        .focusCircleRadiusFactor(1.5)
+        .title("一个巨大的圆形聚焦")
+        .focusBorderColor(Color.GREEN)
+        .titleStyle(0, Gravity.BOTTOM | Gravity.CENTER)
+        .fitWindowsAuto()
+        .build()
+        .show();
+        
+new GuideCaseView.Builder(getActivity())
+        .title("坐标聚焦")
+        .focusRectAtPosition(600, 120, 800, 140)
+        .roundRectRadius(60)
+        .build()
+        .show();       
+```
 
 #### 常用方法
 

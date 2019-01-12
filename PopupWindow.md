@@ -1,35 +1,85 @@
 > 弹出窗是Android中非常重要的组件，它可以给用户予以信息提示、选择，增强用户交互体验。
 
-### XUIPopup
+## XUIPopup
 
 > 包括简单的自定义布局的XUIPopup以及内嵌ListView的XUIListPopup和XUISimplePopup。可定义向上弹出和向下弹出，并且弹出的指示箭头是自适应的。
 
+### XUIPopup
+
 * 演示效果
 
-#### 常用方法
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/xuipopup.png)
 
-1.XUIPopup
-* 设置自定义布局：setContentView(View root)
-* 设置弹窗弹出的动画：setAnimStyle(int animStyle)
-* 设置消失的监听：setOnDismissListener(PopupWindow.OnDismissListener listener)
-* 设置弹出的方向：setPreferredDirection(int preferredDirection)
+* 使用案例
 
-2.XUIListPopup
-* 创建弹窗：
+```
+mNormalPopup = new XUIPopup(getContext());
+TextView textView = new TextView(getContext());
+textView.setLayoutParams(mNormalPopup.generateLayoutParam(
+        DensityUtils.dp2px(getContext(), 250),
+        WRAP_CONTENT
+));
+textView.setLineSpacing(DensityUtils.dp2px(4), 1.0f);
+int padding = DensityUtils.dp2px(20);
+textView.setPadding(padding, padding, padding, padding);
+textView.setText("Popup 可以设置其位置以及显示和隐藏的动画");
+textView.setTextColor(ContextCompat.getColor(getContext(), R.color.xui_config_color_sub_title_common_explain_text));
+mNormalPopup.setContentView(textView);
+mNormalPopup.setOnDismissListener(new PopupWindow.OnDismissListener() {
+    @Override
+    public void onDismiss() {
+        mBtnCommonPopup.setText("显示普通浮层");
+    }
+});
+mNormalPopup.setAnimStyle(XUIPopup.ANIM_GROW_FROM_CENTER);
+mNormalPopup.setPreferredDirection(XUIPopup.DIRECTION_TOP);
+mNormalPopup.show(v);
+```
+
+* 常用方法
+
+1.设置自定义布局：setContentView(View root)
+2.设置弹窗弹出的动画：setAnimStyle(int animStyle)
+3.设置消失的监听：setOnDismissListener(PopupWindow.OnDismissListener listener)
+4.设置弹出的方向：setPreferredDirection(int preferredDirection)
+
+
+### XUIListPopup
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/xuilistpopup.png)
+
+* 使用案例
+
+```
+mMenuPopup = new XUISimplePopup(getContext(), DemoDataProvider.menuItems)
+        .create(new XUISimplePopup.OnPopupItemClickListener() {
+            @Override
+            public void onItemClick(XUISimpleAdapter adapter, AdapterItem item, int position) {
+                ToastUtils.toast(item.getTitle().toString());
+            }
+        });
+mMenuPopup.showDown(v);
+```
+
+* 常用方法
+
+1.创建弹窗：
 
     ```
     T create(int width, int maxHeight, AdapterView.OnItemClickListener onItemClickListener)
     T create(int width, int maxHeight)
     T create(int width)
     ```
-* 设置是否有分割线：T setHasDivider(boolean hasDivider)
-* 设置分割线的资源：T setDivider(Drawable divider)
-* 设置分割线的高度：T setDividerHeight(int dividerHeight)
+2.设置是否有分割线：T setHasDivider(boolean hasDivider)
+3.设置分割线的资源：T setDivider(Drawable divider)
+4.设置分割线的高度：T setDividerHeight(int dividerHeight)
 
 3.XUISimplePopup
-* 设置条目点击监听：T setOnPopupItemClickListener(final OnPopupItemClickListener onItemClickListener)
-* 向下显示：showDown(View v)
-* 向上显示：showUp(View v)
+4.设置条目点击监听：T setOnPopupItemClickListener(final OnPopupItemClickListener onItemClickListener)
+5.向下显示：showDown(View v)
+6.向上显示：showUp(View v)
 
 ### EasyPopup
 
@@ -89,23 +139,51 @@ void showAsDropDown(View anchor, int offsetX, int offsetY)；
 
 * 演示效果
 
-#### 常用方法
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/viewtooltip.png)
 
-* 创建并设置提示控件依附的View：ViewTooltip on(final View view)
-* 设置提示显示的相对位置：position(Position position)
-* 设置自定义提示布局：customView(View customView)
-* 设置提示持续的时间：duration(long duration)
-* 设置提示框的背景颜色：color(int color)
-* 设置显示和隐藏的监听：
+* 使用案例
+
+```
+ViewTooltip
+    .on(mEditText)
+    .color(Color.BLACK)
+    .position(ViewTooltip.Position.LEFT)
+    .text("Some tooltip with long text")
+    .clickToHide(true)
+    .autoHide(false, 0)
+    .animation(new ViewTooltip.FadeTooltipAnimation(500))
+    .onDisplay(new ViewTooltip.ListenerDisplay() {
+        @Override
+        public void onDisplay(View view) {
+            ToastUtils.toast("onDisplay");
+        }
+    })
+    .onHide(new ViewTooltip.ListenerHide() {
+        @Override
+        public void onHide(View view) {
+            ToastUtils.toast("onHide");
+        }
+    })
+    .show();
+```
+
+* 常用方法
+
+1.创建并设置提示控件依附的View：ViewTooltip on(final View view)
+2.设置提示显示的相对位置：position(Position position)
+3.设置自定义提示布局：customView(View customView)
+4.设置提示持续的时间：duration(long duration)
+5.设置提示框的背景颜色：color(int color)
+6.设置显示和隐藏的监听：
 
     ```
     onDisplay(ListenerDisplay listener)；
     onHide(ListenerHide listener)；
     ```
-* 设置间隔的距离：padding(int left, int top, int right, int bottom)
-* 设置显示和隐藏的动画：animation(TooltipAnimation tooltipAnimation)
-* 设置提示的文字：text(String text)
-* 设置圆角的角度：corner(int corner)
-* 设置提示文字的颜色：textColor(int textColor)
-* 设置提示文字的字体大小：textSize(int unit, float textSize)
-* 设置是否点击隐藏：clickToHide(boolean clickToHide)
+7.设置间隔的距离：padding(int left, int top, int right, int bottom)
+8.设置显示和隐藏的动画：animation(TooltipAnimation tooltipAnimation)
+9.设置提示的文字：text(String text)
+10.设置圆角的角度：corner(int corner)
+11.设置提示文字的颜色：textColor(int textColor)
+12.设置提示文字的字体大小：textSize(int unit, float textSize)
+13.设置是否点击隐藏：clickToHide(boolean clickToHide)
