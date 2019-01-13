@@ -4,6 +4,29 @@
 
 > 一个提供多状态布局的布局框架，支持自定义状态布局，提供默认5种状态布局内容：加载中、出错、空数据、离线、未打开定位。可全局配置他们的展现形式，也可以自定义布局样式。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/statefullayout1.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/statefullayout2.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/statefullayout3.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/statefullayout4.png)
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/statefullayout5.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.statelayout.StatefulLayout
+    android:id="@+id/ll_stateful"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="10dp"
+    android:background="#e2e2e2"
+    app:stf_animationEnabled="true"
+    app:stf_inAnimation="@android:anim/slide_in_left"
+    app:stf_outAnimation="@android:anim/slide_out_right">
+
+    <include layout="@layout/layout_content_view" />
+
+</com.xuexiang.xui.widget.statelayout.StatefulLayout>
+```
+
 * 属性表: (StateLayout)
 
 属性名 | 类型 | 默认值 | 备注
@@ -47,6 +70,21 @@ stf_outAnimation | reference | android.R.anim.fade_out | 退出的动画
 ### MultipleStatusView
 
 > 一个提供布局状态切换管理的布局，支持：加载中、出错、空数据、离线和正文这5中状态布局。可以获得当前布局的状态，布局通过属性设置加载，当然也提供了默认的状态布局。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/multiplestatusview1.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/multiplestatusview2.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/multiplestatusview3.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/multiplestatusview4.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.statelayout.MultipleStatusView
+    android:id="@+id/multiple_status_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="?attr/xui_actionbar_height"
+    app:msv_contentView="@layout/layout_content_view"/>
+```
 
 * 属性表: (MultipleStatusView)
 
