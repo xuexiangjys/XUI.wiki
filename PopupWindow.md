@@ -270,3 +270,44 @@ ViewTooltip
 12.设置提示文字的字体大小：textSize(int unit, float textSize)
 
 13.设置是否点击隐藏：clickToHide(boolean clickToHide)
+
+### CookieBar
+
+> 顶部和底部信息消息显示条, 类似Snackbar,支持自定义布局。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/cookiebar.png)
+
+* 使用案例
+
+```
+CookieBar.builder(getActivity())
+    .setTitle(R.string.cookie_title)
+    .setIcon(R.mipmap.ic_launcher)
+    .setMessage(R.string.cookie_message)
+    .setLayoutGravity(Gravity.BOTTOM)
+    .setAction(R.string.cookie_action, new View.OnClickListener() {
+        @Override
+        public void onClick(View view) {
+            ToastUtils.toast("点击消失！");
+        }
+    })
+    .show();
+    
+CookieBar.builder(getActivity())
+    .setTitle(R.string.cookie_title)
+    .setMessage(R.string.cookie_message)
+    .setDuration(3000)
+    .setBackgroundColor(R.color.colorPrimary)
+    .setActionColor(android.R.color.white)
+    .setTitleColor(android.R.color.white)
+    .setAction(R.string.cookie_action, new View.OnClickListener() {
+        @Override
+        public void onClick(View view) {
+            ToastUtils.toast("点击消失！");
+        }
+    })
+    .show();    
+```
+

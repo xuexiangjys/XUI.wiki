@@ -66,3 +66,22 @@ msv_contentView | reference | / | 主内容页面的布局
 * 显示加载中视图:showLoading()
 * 显示无网络视图:showNoNetwork()
 * 显示内容视图:showContent()
+
+### StatusView
+
+> 可自定义状态显示的悬浮布局，常用于网络状态的信息提示等。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/status_loading.png)
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/status_success.png)
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/status_error.png)
+
+* 使用案例
+
+```
+mStatusView.setStatus(Status.COMPLETE); //成功的状态
+mStatusView.setStatus(Status.ERROR); //出错的状态
+mStatusView.setStatus(Status.LOADING); //加载中的状态
+mStatusView.setStatus(Status.NONE); //无状态
+```

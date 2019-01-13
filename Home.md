@@ -19,6 +19,7 @@
 * [EditText](https://github.com/xuexiangjys/XUI/wiki/EditText)
 * [FlowLayout](https://github.com/xuexiangjys/XUI/wiki/FlowLayout)
 * [GuidView](https://github.com/xuexiangjys/XUI/wiki/GuidView)
+* [ImageView](https://github.com/xuexiangjys/XUI/wiki/ImageView)
 * [Picker](https://github.com/xuexiangjys/XUI/wiki/Picker)
 * [PopupWindow](https://github.com/xuexiangjys/XUI/wiki/PopupWindow)
 * [Progress](https://github.com/xuexiangjys/XUI/wiki/Progress)
