@@ -28,3 +28,27 @@
 * [StateLayout](https://github.com/xuexiangjys/XUI/wiki/StateLayout)
 * [TabBar](https://github.com/xuexiangjys/XUI/wiki/TabBar)
 * [TextView](https://github.com/xuexiangjys/XUI/wiki/TextView)
+
+## 资源样式
+
+* [主题](https://github.com/xuexiangjys/XUI/wiki/)
+
+* [样式](https://github.com/xuexiangjys/XUI/wiki/)
+
+* [资源](https://github.com/xuexiangjys/XUI/wiki/)
+
+## 工具类使用
+
+* [UI工具类](https://github.com/xuexiangjys/XUI/wiki/)
+
+## 拓展
+
+* [城市选择](https://github.com/xuexiangjys/XUI/wiki/)
+
+* [Web浏览器](https://github.com/xuexiangjys/XUI/wiki/)
+
+* [二维码](https://github.com/xuexiangjys/XUI/wiki/)
+
+* [小视频录制](https://github.com/xuexiangjys/XUI/wiki/)
+
+
