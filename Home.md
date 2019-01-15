@@ -31,7 +31,7 @@
 
 ## 资源样式
 
-* [主题](https://github.com/xuexiangjys/XUI/wiki/)
+* [主题](https://github.com/xuexiangjys/XUI/wiki/%E4%B8%BB%E9%A2%98)
 
 * [样式](https://github.com/xuexiangjys/XUI/wiki/)
 
