@@ -47,6 +47,7 @@ met_iconLeft | reference | -1 | 左侧图标资源
 met_iconRight | reference | -1 | 右侧图标资源
 met_iconPadding | dimension | 8dp | 图标与输入区域的距离
 met_clearButton | boolean | false | 是否使用清除按钮
+met_passWordButton | boolean | false | 是否使用显示密码按钮
 met_floatingLabelTextSize | dimension | 12sp | 悬浮提示文字的大小
 met_floatingLabelTextColor | color | -1 | 悬浮提示文字的颜色
 met_bottomTextSize | dimension | 12sp | 底部提示文字的大小
@@ -57,6 +58,8 @@ met_textColor | color | / | 输入文字的颜色
 met_textColorHint | color | / | 提示文字的颜色
 met_validateOnFocusLost | boolean | false | 是否失去焦点后自动校验
 met_checkCharactersCountAtBeginning | boolean | true | 是否在文字显示的时候开始计算文字的数量
+met_regexp | string | / | 校验的正则表达式
+met_errorMessage | string | / | 校验不通过的提示信息
 
 ### ClearEditText
 

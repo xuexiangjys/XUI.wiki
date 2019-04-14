@@ -78,18 +78,18 @@ mEasyIndicator.setViewPager(mViewPager, mPagerAdapter);
 :-|:-:|:-:|:-
 indicator_width | dimension | -1(MATCH_PARENT) | 指示器的宽度
 indicator_height | dimension | 45px | 指示器的高度
-indicator_bottom_line_color | color | R.attr.xui_config_color_separator_dark | 指示器底部指示线的颜色
-indicator_bottom_line_height | dimension | 0 | 指示器底部指示线的高度
-indicator_bottom_height | dimension | 3 | 指示器底部的高度
 indicator_textSize | dimension | 14px | 指示器文字的大小
 indicator_select_textSize | dimension | 14px | 指示器选中时文字的大小
-indicator_vertical_line_w | dimension | 0 | 指示器垂直分割线的宽度
-indicator_vertical_line_h | dimension | 0 | 指示器垂直分割线的高度
 indicator_selected_color | color | R.attr.colorAccent | 指示器选中时的背景颜色
 indicator_normal_color | color | 黑色 | 指示器未选中时的背景颜色
+indicator_line_show | boolean | true | 是否显示底部指示器
+indicator_line_height | dimension | 3 | 指示器底部的高度
 indicator_line_color | color | R.attr.colorAccent | 指示器指示线的颜色
+indicator_bottom_line_color | color | R.attr.xui_config_color_separator_dark | 指示器底部指示线的颜色
+indicator_bottom_line_height | dimension | 0 | 指示器底部指示线的高度
+indicator_vertical_line_w | dimension | 0 | 指示器垂直分割线的宽度
+indicator_vertical_line_h | dimension | 0 | 指示器垂直分割线的高度
 indicator_vertical_line_color | color | R.attr.xui_config_color_separator_dark | 指示器垂直分割线的颜色
-indicator_isBottom_line | boolean | true | 是否显示底部指示器
 
 ### TabSegment
 
@@ -127,7 +127,8 @@ ts_mode | enum | fixed | 指示器的模式
 ts_space | dimension | 10dp | tab间的空隙
 ts_icon_position | enum | left | 图标的位置
 ts_typeface_provider | string | / | 文字的样式
-
+ts_selected_color | color | R.attr.colorAccent | tab选中时的颜色
+ts_normal_color | color | R.color.xui_config_color_gray_5 | tab未选中时的颜色
 
 ### VerticalTabLayout
 
