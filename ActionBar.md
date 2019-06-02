@@ -36,6 +36,7 @@ tb_sideTextColor | color | Color.WHITE | 左右文字的颜色
 tb_titleTextColor | color | Color.WHITE | 主标题文字的颜色
 tb_subTitleTextColor | color | Color.WHITE | 副标题文字的颜色
 tb_actionTextColor | color | Color.WHITE | 附加动作文字的颜色
+tb_centerGravity | enum | center | 中间title的对齐方式
 tb_sideTextSize | dimension | 15sp | 左右文字的大小
 tb_titleTextSize | dimension | 18sp | 主标题文字的大小
 tb_subTitleTextSize | dimension | 12sp | 副标题文字的大小

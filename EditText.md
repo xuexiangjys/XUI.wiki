@@ -35,6 +35,8 @@ met_floatingLabel | enum | none（normal,highlight） | 悬浮提示文字的样
 met_errorColor | color | #e7492E | 出现错误时文字的颜色
 met_minCharacters | integer | 0 | 最少文字的限制（0代表无限）
 met_maxCharacters | integer | 0 | 最多文字的限制（0代表无限）
+met_allowEmpty | boolean | true | 是否允许输入为空
+met_errorEmpty | string | "输入不能为空" | 为空的错误提示
 met_singleLineEllipsis | boolean | false | 底部文字是否显示单行，显示不全的省略号
 met_helperText | string | / | 在底部的辅助文字
 met_helperTextColor | color | -1 |  辅助文字的颜色
@@ -182,3 +184,39 @@ vet_show_errorIcon | boolean | true | 是否显示出错图标
 vet_errorIcon | reference | R.drawable.ic_default_tip_btn | 出错提示的图片资源
 vet_errorIconSize | dimension | 0 | 出错提示的图片尺寸
 vet_tipPosition | enum | right(left,top,bottom) | 出错提示显示的位置
+
+
+### VerifyCodeEditText
+
+> 用于手机验证码验证和支付密码验证的输入框组件。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.edittext.verify.VerifyCodeEditText
+    android:id="@+id/vcet_1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="10dp"
+    android:layout_marginTop="26dp"
+    android:layout_marginRight="10dp"
+    app:vcet_is_pwd="true"
+    app:vcet_number="6"
+    app:vcet_pwd_radius="10dp"
+    app:vcet_text_color="#000000"
+    app:vcet_width="50dp" />
+```
+
+* 属性表: (VerifyCodeEditText)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+vcet_number | integer | 4 | 输入框的数量
+vcet_width | dimension | 21dp | 每一个输入框的宽度
+vcet_divider | reference | / | 输入框之间的分割线
+vcet_text_color | color | Color.BLACK | 输入框文字颜色
+vcet_text_size | dimension | 16sp | 输入框文字大小
+vcet_bg_focus | reference | / | 输入框获取焦点时边框
+vcet_bg_normal | reference | / | 输入框没有焦点时边框
+vcet_is_pwd | boolean | false | 是否是密码模式
+vcet_pwd_radius | dimension | 5dp | 密码模式时,圆的半径
