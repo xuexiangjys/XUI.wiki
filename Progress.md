@@ -115,3 +115,99 @@ lvl_message | string | “数据加载中...” | loading提示信息
 mlv_loading_view_size | dimension | 32dp | loading控件的大小
 mlv_loading_view_color | color | Color.WHITE | loading控件的颜色
 
+### CircleProgressView
+
+> 非常漂亮的环形进度条。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.progress.CircleProgressView
+    android:id="@+id/progressView_circle_small"
+    android:layout_width="90dp"
+    android:layout_height="90dp"
+    android:layout_marginStart="12dp"
+    android:layout_marginTop="12dp"
+    app:cpv_animate_type="AccelerateDecelerateInterpolator"
+    app:cpv_circle_broken="false"
+    app:cpv_end_color="#00EEFA"
+    app:cpv_end_progress="78"
+    app:cpv_isFilled="false"
+    app:cpv_isTracked="true"
+    app:cpv_progress_duration="2000"
+    app:cpv_progress_textColor="#28AAFB"
+    app:cpv_progress_textSize="18sp"
+    app:cpv_start_color="#0052a3"
+    app:cpv_start_progress="0"
+    app:cpv_track_color="#22FFF5"
+    app:cpv_track_width="4dp"
+    app:cpv_progress_width="8dp"/>
+```
+
+* 属性表: (CircleProgressView)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+cpv_start_progress | integer | 0 | 起始进度
+cpv_end_progress | integer | 60 | 终止进度
+cpv_start_color | color | #FFC288 | 渐变效果的起始颜色
+cpv_end_color | integer | #FF8F5D | 渐变效果的终止颜色
+cpv_isTracked | boolean | false | 是否显示轨迹背景
+cpv_track_width | dimension | 16dp | 轨迹宽度（边界宽度）
+cpv_progress_width | dimension | 16dp | 进度条的宽度
+cpv_track_color | color | #F3E5DD | 轨迹背景的颜色
+cpv_progress_duration | integer | 1200ms | 动画时长
+cpv_progress_textVisibility | boolean | true | 是否显示进度值文本
+cpv_progress_textColor | color | R.attr.colorAccent | 进度值的颜色
+cpv_progress_textSize | dimension | 14sp | 进度值的文本字体大小
+cpv_animate_type | enum | AccelerateDecelerateInterpolator | 动画类型
+cpv_isFilled | boolean | false | 是否内部填充
+cpv_circle_broken | boolean | false | 是选择圆形还是弧形进度条【true: 弧形, false: 圆形】
+cpv_isGraduated | boolean | false | 圆弧是否是分层级的（不连续）
+cpv_scaleZone_width | dimension | 6dp | 指示条的宽度
+cpv_scaleZone_length | dimension | 22dp | 指示条的长度
+cpv_scaleZone_corner_radius | dimension | 8dp | 指示条的圆角
+cpv_scaleZone_padding | dimension | 16dp | 指示条的padding
+
+### HorizontalProgressView
+
+> 非常漂亮的水平进度条。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.progress.HorizontalProgressView
+        android:id="@+id/hpv_language"
+        android:layout_width="120dp"
+        android:layout_height="30dp"
+        app:hpv_end_color="@color/purple_start"
+        app:hpv_end_progress="92"
+        app:hpv_isTracked="true"
+        app:hpv_progress_duration="2600"
+        app:hpv_progress_textColor="#696969"
+        app:hpv_progress_textVisibility="false"
+        app:hpv_start_color="@color/purple_light"
+        app:hpv_track_color="#f4f4f4"
+        app:hpv_track_width="8dp" />
+```
+
+* 属性表: (HorizontalProgressView)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+hpv_start_progress | integer | 0 | 起始进度
+hpv_end_progress | integer | 60 | 终止进度
+hpv_start_color | color | #FFC288 | 渐变效果的起始颜色
+hpv_end_color | integer | #FF8F5D | 渐变效果的终止颜色
+hpv_isTracked | boolean | false | 是否显示轨迹背景
+hpv_track_width | dimension | 16dp | 进度条的宽度（边界宽度）
+hpv_track_color | color | #F3E5DD | 轨迹背景的颜色
+hpv_progress_duration | integer | 1200ms | 动画时长
+hpv_progress_textVisibility | boolean | true | 是否显示进度值文本
+hpv_progress_textColor | color | R.attr.colorAccent | 进度值的颜色
+hpv_progress_textSize | dimension | 14sp | 进度值的文本字体大小
+hpv_animate_type | enum | AccelerateDecelerateInterpolator | 动画类型
+hpv_corner_radius | dimension | 5dp | 圆角半径
+hpv_text_padding_bottom | dimension | 5dp | 文字距离view的padding
+hpv_text_movedEnable | boolean | true | 设置进度值是否跟随控件动画移动
+

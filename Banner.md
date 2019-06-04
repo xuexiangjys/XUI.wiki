@@ -1,4 +1,8 @@
-> Android轮播控件。支持自定义轮播样式，轮播布局可自定义，目前提供SimpleImageBanner（图片）、SimpleTextBanner（文字）、SimpleGuideBanner（引导页）三种样式的轮播控件。
+> Android轮播控件,常用于APP的首页顶部，是应用营销宣传的重要入口。
+
+### BaseBanner
+
+> 支持自定义轮播样式，轮播布局可自定义，目前提供SimpleImageBanner（图片）、SimpleTextBanner（文字）、SimpleGuideBanner（引导页）三种样式的轮播控件。
 
 * 演示效果
 
@@ -69,3 +73,27 @@ bb_indicatorUnselectColor | color | #88ffffff | 设置指示器未选中颜色
 bb_indicatorCornerRadius | dimension | 3dp | 设置指示器圆角弧度,单位dp
 bb_indicatorSelectRes | reference | / | 设置指示器选中drawable资源
 bb_indicatorUnselectRes | reference | / | 设置指示器未选中drawable资源
+
+### BannerLayout
+
+> 使用RecyclerView实现的Banner轮播图控件，支持无限轮播。
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+bl_interval | integer | 4000ms | 轮播间隔，单位ms
+bl_showIndicator | boolean | true | 是否显示轮播索引
+bl_orientation | enum | horizontal | 轮播的方向
+bl_autoPlaying | boolean | true | 是否是自动轮播
+bl_indicatorSelectedSrc | reference | / | 轮播索引选中的效果
+bl_indicatorUnselectedSrc | reference | / | 轮播索引未选中的效果
+bl_indicatorSize | dimension | 5dp | 轮播索引的大小
+bl_indicatorSelectedColor | color | R.color.xui_config_color_red | 轮播索引选中的颜色
+bl_indicatorUnselectedColor | color | R.color.xui_config_color_gray_2 | 轮播索引未选中的颜色
+bl_indicatorSpace | dimension | 4dp | 索引器之间的间隔
+bl_indicatorMarginLeft | dimension | 16dp | 索引器的左侧边距
+bl_indicatorMarginRight | dimension | 0dp | 索引器的右侧边距
+bl_indicatorMarginBottom | dimension | 11dp | 索引器的底部边距
+bl_indicatorGravity | enum | left | 索引器的对齐方式
+bl_itemSpace | dimension | 10dp | 轮播图之间的间距
+bl_centerScale | float | 1.2F | 图片缩放系数
+bl_moveSpeed | float | 1.0F | 轮播速度

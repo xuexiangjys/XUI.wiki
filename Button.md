@@ -197,6 +197,50 @@ swb_textExtra | dimension | 0 | 文字拓展的空间
 swb_textAdjust | dimension | 0 | 文字显示区域调整
 
 
+### RippleView
+
+> 点击出现水波纹效果的组件。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.RippleView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="?attr/xui_config_content_spacing_horizontal"
+    app:rv_type="simpleRipple">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:layout_marginStart="?attr/xui_config_content_spacing_horizontal"
+        android:layout_marginEnd="?attr/xui_config_content_spacing_horizontal"
+        android:background="@color/app_color_theme_1"
+        android:gravity="center"
+        android:text="单波纹"
+        android:textColor="@color/xui_config_color_white"
+        android:textSize="20sp" />
+
+</com.xuexiang.xui.widget.button.RippleView>
+```
+
+* 属性表: (RippleView)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+rv_alpha | integer | 90 |  水波的透明度
+rv_frameRate | integer | 10 | 水波变化的帧率
+rv_rippleDuration | integer | 400ms | 水波持续的时间
+rv_color | color | Color.WHITE | 水波的颜色
+rv_centered | boolean | false | 水波是否从控件的中心起
+rv_type | enum | simpleRipple | 水波的样式
+rv_ripplePadding | dimension | 0 | 水波的padding
+rv_zoom | boolean | false | 是否支持缩放动画
+rv_zoomScale | float | 1.03F | 缩放倍率
+rv_zoomDuration | integer | 200ms | 缩放动画持续的时间
+
+
 ### FloatingActionButton
 
 > Google的支持包design中提供的优秀悬浮按钮。

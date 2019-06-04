@@ -105,6 +105,8 @@ msv_contentView | reference | / | 主内容页面的布局
 * 显示无网络视图:showNoNetwork()
 * 显示内容视图:showContent()
 
+【注意】：自定义的状态布局的根布局一定要设有控件的ID，否则可能导致切换异常。
+
 ### StatusView
 
 > 可自定义状态显示的悬浮布局，常用于网络状态的信息提示等。
@@ -123,3 +125,13 @@ mStatusView.setStatus(Status.ERROR); //出错的状态
 mStatusView.setStatus(Status.LOADING); //加载中的状态
 mStatusView.setStatus(Status.NONE); //无状态
 ```
+
+* 属性表: (StatusView)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+sv_complete | reference | R.layout.msv_loading_view | 加载页面的布局
+sv_error | reference | R.layout.msv_error_view | 错误页面的布局
+sv_loading | reference | R.layout.msv_empty_view | 空页面的布局
+sv_custom | reference | R.layout.msv_no_network_view | 没有网络的页面布局
+sv_dismissOnComplete | boolean | / | 主内容页面的布局

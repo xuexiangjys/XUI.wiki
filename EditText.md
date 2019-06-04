@@ -150,7 +150,7 @@ pet_iconShow | integer | R.drawable.icon_visibility_24dp | 显示密码的图标
 pet_iconHide | integer | R.drawable.icon_visibility_off_24dp | 隐藏密码的图标资源
 pet_hoverShowsPw | boolean | false | 是否触摸显示密码
 pet_nonMonospaceFont | boolean | false | 是否使用系统默认字体
-pet_enableIconAlpha | boolean | false | 图标是否设置透明度
+pet_enableIconAlpha | boolean | true | 图标是否设置透明度
 
 ### ValidatorEditText
 
@@ -216,7 +216,7 @@ vcet_width | dimension | 21dp | 每一个输入框的宽度
 vcet_divider | reference | / | 输入框之间的分割线
 vcet_text_color | color | Color.BLACK | 输入框文字颜色
 vcet_text_size | dimension | 16sp | 输入框文字大小
-vcet_bg_focus | reference | / | 输入框获取焦点时边框
-vcet_bg_normal | reference | / | 输入框没有焦点时边框
+vcet_bg_focus | reference | / | 输入框获取焦点时背景
+vcet_bg_normal | reference | / | 输入框没有焦点时背景
 vcet_is_pwd | boolean | false | 是否是密码模式
 vcet_pwd_radius | dimension | 5dp | 密码模式时,圆的半径

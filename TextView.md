@@ -411,3 +411,29 @@ new BadgeView(getContext()).bindTarget(imageView)
 * 绑定控件：bindTarget(View view)
 
 * 隐藏标记：hide(boolean animate)
+
+### AutoFitTextView
+
+> 可根据TextView控件的尺寸大小，自适应字体大小。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.textview.autofit.AutoFitTextView
+    android:id="@+id/aftv"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:layout_marginTop="10dp"
+    android:gravity="center_vertical"
+    android:maxLines="2"
+    android:text="This is the test content:"
+    android:textSize="30sp" />
+```
+
+* 属性表: (AutoFitTextView)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+aftv_enable | boolean | true | 自动字体大小适应功能是否开启
+aftv_minTextSize | dimension | 8sp | 调整的最小的字体大小
+aftv_precision | float | 0.5 | 调整的精度，精度值越小，越精准，耗时越长
