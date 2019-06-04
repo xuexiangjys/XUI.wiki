@@ -41,6 +41,8 @@
 * [二维码](https://github.com/xuexiangjys/XUI/wiki/%E4%BA%8C%E7%BB%B4%E7%A0%81)
 * [小视频录制](https://github.com/xuexiangjys/XUI/wiki/%E5%B0%8F%E8%A7%86%E9%A2%91%E5%BD%95%E5%88%B6)
 * [悬浮窗](https://github.com/xuexiangjys/XUI/wiki/%E6%82%AC%E6%B5%AE%E7%AA%97)
+* [图表](https://github.com/xuexiangjys/XUI/wiki/%E5%9B%BE%E8%A1%A8)
+* [日历](https://github.com/xuexiangjys/XUI/wiki/%E6%97%A5%E5%8E%86)
 
 
 
