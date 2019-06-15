@@ -132,7 +132,7 @@ sEditBackGround | reference | / | 中间输入框的背景
 sEditTextWidth | dimension | (-1)MATCH_PARENT | 中间输入框的宽度
 sEditTextString | string | "" | 中间输入框默认的内容
 sEditTextHint | string | "" | 中间输入框的提示信息
-sEditTextClearButton | boolean | true | 中间输入框是否支持清空按钮
+sEditTextButtonType | enum | clear | 中间输入框的按钮类型
 android:inputType | / | / | 中间输入框输入的类型
 
 
