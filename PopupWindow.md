@@ -311,3 +311,17 @@ CookieBar.builder(getActivity())
     .show();    
 ```
 
+### XToast
+
+> 自定义Toast样式
+
+* 使用案例
+
+```
+XToast.error(getContext(), R.string.error_message).show();
+XToast.success(getContext(), R.string.success_message).show();
+XToast.info(getContext(), R.string.info_message).show();
+XToast.warning(getContext(), R.string.warning_message).show();
+XToast.normal(getContext(), R.string.normal_message_without_icon).show();
+```
+

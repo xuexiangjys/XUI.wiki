@@ -119,6 +119,10 @@ mlv_loading_view_color | color | Color.WHITE | loading控件的颜色
 
 > 非常漂亮的环形进度条。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/circleprogressview.png)
+
 * 使用案例
 
 ```
@@ -173,6 +177,10 @@ cpv_scaleZone_padding | dimension | 16dp | 指示条的padding
 
 > 非常漂亮的水平进度条。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/horizontalprogressview.png)
+
 * 使用案例
 
 ```
@@ -211,3 +219,60 @@ hpv_corner_radius | dimension | 5dp | 圆角半径
 hpv_text_padding_bottom | dimension | 5dp | 文字距离view的padding
 hpv_text_movedEnable | boolean | true | 设置进度值是否跟随控件动画移动
 
+### RatingBar
+
+> 星级评分控件，可自定义组件的样式，支持动画效果。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/ratingbar.png)
+
+* 使用案例
+
+```
+
+<com.xuexiang.xui.widget.progress.ratingbar.RatingBar
+    android:id="@+id/rating_bar"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="8dp"
+    android:layout_marginTop="16dp"
+    android:layout_marginRight="8dp"
+    app:srb_numStars="7"
+    app:srb_rating="2.5"
+    app:srb_starHeight="35dp"
+    app:srb_starPadding="5dp"
+    app:srb_starWidth="35dp" />
+            
+<com.xuexiang.xui.widget.progress.ratingbar.RotationRatingBar
+    android:id="@+id/rrb_custom"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="8dp"
+    android:layout_marginTop="16dp"
+    android:layout_marginRight="8dp"
+    app:srb_drawableEmpty="@android:color/transparent"
+    app:srb_drawableFilled="@drawable/ic_star_green"
+    app:srb_isIndicator="true"
+    app:srb_starHeight="12dp"
+    app:srb_starPadding="3dp"
+    app:srb_starWidth="12dp"/>
+```
+
+* 属性表: (RatingBar)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+srb_numStars | integer | 5 | 总共最大的星级数
+srb_minimumStars | float | 0 | 最小星级数
+srb_rating | float | 0 | 当前的星级
+srb_starPadding | dimension | 20px | 星星之间的间距
+srb_drawableEmpty | reference | R.drawable.srb_ic_empty | 星星为空时的图案
+srb_drawableFilled | reference | R.drawable.srb_ic_filled | 星星填充时的图案
+srb_isIndicator | boolean | false | 是否只是指示器，不可以评分
+srb_scrollable | boolean | true | 是否可以滑动设置评分
+srb_clickable | boolean | true | 是否可以点击设置评分
+srb_clearRatingEnabled | boolean | true | 重复点击是否可以清空评分
+srb_starWidth | dimension | WRAP_CONTENT | 星星的宽度
+srb_starHeight | dimension | WRAP_CONTENT | 星星的高度
+srb_stepSize | float | 1 | 星星的进度单位

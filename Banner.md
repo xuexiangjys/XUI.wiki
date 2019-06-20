@@ -78,6 +78,23 @@ bb_indicatorUnselectRes | reference | / | 设置指示器未选中drawable资源
 
 > 使用RecyclerView实现的Banner轮播图控件，支持无限轮播。
 
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/bannerlayout.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.banner.recycler.BannerLayout
+    android:id="@+id/bl_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="200dp"
+    app:bl_autoPlaying="true"
+    app:bl_centerScale="1.3"
+    app:bl_itemSpace="10dp"
+    app:bl_moveSpeed="1.8" />
+```
+
 属性名 | 类型 | 默认值 | 备注
 :-|:-:|:-:|:-
 bl_interval | integer | 4000ms | 轮播间隔，单位ms

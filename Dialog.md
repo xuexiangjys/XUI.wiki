@@ -341,3 +341,17 @@ mLoadingDialog = WidgetUtils.getLoadingDialog(getContext())
 * 修改图标配置：setLoadingIcon(Drawable icon)
 * 资源回收：Recycle()
 * 设置loading旋转的速度：setLoadingSpeed(int speed)
+
+### MiniLoadingDialog
+
+> 自定义的loading对话框，类似IOS的loading加载框，支持更新提示信息。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/minidialog.png)
+
+* 使用案例
+
+```
+mMiniLoadingDialog =  WidgetUtils.getMiniLoadingDialog(getContext());
+```

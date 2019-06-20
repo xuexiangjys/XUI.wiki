@@ -185,10 +185,46 @@ vet_errorIcon | reference | R.drawable.ic_default_tip_btn | 出错提示的图�
 vet_errorIconSize | dimension | 0 | 出错提示的图片尺寸
 vet_tipPosition | enum | right(left,top,bottom) | 出错提示显示的位置
 
+### MultiLineEditText
+
+> 多行计数输入框。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/multilineedittext.png)
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.edittext.MultiLineEditText
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp" />
+```
+
+* 属性表: (MultiLineEditText)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+mlet_maxCount | integer | 240 | 最大输入文字的数目
+mlet_ignoreCnOrEn | boolean | true | 是否忽略中英文的差异
+mlet_hintText | string | / | 输入框提示文字
+mlet_hintTextColor | color | R.attr.xui_config_color_hint_text | 输入框提示文字的颜色
+mlet_contentPadding | dimension | 10dp | 输入框的padding
+mlet_contentBackground | reference | / | 输入框背景
+mlet_contentText | string | / | 输入框的内容
+mlet_contentTextSize | dimension | 14sp | 输入框文字的大小
+mlet_contentTextColor | color | R.attr.xui_config_color_input_text | 输入框文字的颜色
+mlet_contentViewHeight | dimension | 140dp | 输入框的高度
+mlet_showSurplusNumber | boolean | false | 统计数字显示剩余数目
 
 ### VerifyCodeEditText
 
 > 用于手机验证码验证和支付密码验证的输入框组件。
+
+* 演示效果
+
+![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/verifycodeedittext.png)
 
 * 使用案例
 
