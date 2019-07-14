@@ -26,6 +26,7 @@
 属性名 | 类型 | 默认值 | 备注
 :-|:-:|:-:|:-
 ms_entries | reference | / | 下拉框选择的内容
+ms_arrow_image | reference | / | 下拉框箭头的资源
 ms_arrow_tint | color | / | 下拉框箭头的颜色， 默认和字体的颜色一样
 ms_hide_arrow | boolean | true | 下拉框是否有箭头
 ms_background_color | color | Color.WHITE | 下拉框背景的颜色

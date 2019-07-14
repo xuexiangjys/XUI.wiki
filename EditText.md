@@ -50,6 +50,7 @@ met_iconRight | reference | -1 | 右侧图标资源
 met_iconPadding | dimension | 8dp | 图标与输入区域的距离
 met_clearButton | boolean | false | 是否使用清除按钮
 met_passWordButton | boolean | false | 是否使用显示密码按钮
+met_isAsteriskStyle | boolean | false | 密码输入框文字的样式是否是“*”
 met_floatingLabelTextSize | dimension | 12sp | 悬浮提示文字的大小
 met_floatingLabelTextColor | color | -1 | 悬浮提示文字的颜色
 met_bottomTextSize | dimension | 12sp | 底部提示文字的大小
@@ -151,6 +152,7 @@ pet_iconHide | integer | R.drawable.icon_visibility_off_24dp | 隐藏密码的�
 pet_hoverShowsPw | boolean | false | 是否触摸显示密码
 pet_nonMonospaceFont | boolean | false | 是否使用系统默认字体
 pet_enableIconAlpha | boolean | true | 图标是否设置透明度
+pet_isAsteriskStyle | boolean | false | 密码输入框文字的样式是否是“*”
 
 ### ValidatorEditText
 
