@@ -38,7 +38,7 @@ git clone https://github.com/xuexiangjys/XUI.git
 
 * 由于Demo中使用了我的另一个页面框架库[XPage](https://github.com/xuexiangjys/XPage), demo中的代码有一个`AppPageConfig`的类是编译时自动生成的，如果提示类找不到的话是没有关系的，Build一下就出来了，当然你也可以直接运行。
 
-* 演示Demo的程序跑通是肯定没有任何问题的，如果你没有跑成功，请你检查自己的环境是否都配置正确了！
+* 演示Demo的程序跑通是肯定没有任何问题的，不行就多clean几下再运行，如果你依然没有跑成功，那就请你检查自己的环境是否都配置正确了！
 
 ### 2、选择你想要使用的组件，找到对应的示例代码
 
