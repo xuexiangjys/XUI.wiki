@@ -34,7 +34,7 @@ git clone https://github.com/xuexiangjys/XUI.git
 
 代码运行需要注意的几点:
 
-* 网速慢的话，依赖库可能下载很慢（timeout），多试几次就行了。
+* 如果出现一堆`Unable to resolve dependency for xxxx`,那是项目依赖的版本库没有下载成功，这个和你当前的网络有关。网速慢的话，依赖库可能下载很慢（timeout），多试几次就行了。
 
 * 由于Demo中使用了我的另一个页面框架库[XPage](https://github.com/xuexiangjys/XPage), demo中的代码有一个`AppPageConfig`的类是编译时自动生成的，如果提示类找不到的话是没有关系的，Build一下就出来了，当然你也可以直接运行。
 
