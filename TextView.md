@@ -125,8 +125,6 @@ sShapeStrokeColor | color | #ffffffff | 边框颜色
 sLeftTextBackground | reference | / | 左边textView的背景
 sCenterTextBackground | reference | / | 中间textView的背景
 sRightTextBackground | reference | / | 右边textView的背景
-sLeftIconShowCircle | boolean | false | 左边ImageView是否显示为圆形
-sRightIconShowCircle | boolean | false | 右边ImageView是否显示为圆形
 sEnableEdit | boolean | false | 中间是否可编辑
 sEditBackGround | reference | / | 中间输入框的背景
 sEditTextWidth | dimension | (-1)MATCH_PARENT | 中间输入框的宽度
