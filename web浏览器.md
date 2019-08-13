@@ -36,8 +36,7 @@ dependencies {
 -dontwarn com.just.agentweb.**
 ```
 
-Java 注入类不要混淆 ， 例如 sample 里面的 AndroidInterface 类 ， 需要 Keep 。
-
+Java 注入类不要混淆 ， 例如 XUIDemo 里面的 AndroidInterface 类 ， 需要 Keep 。
 ```
--keepclassmembers class com.just.agentweb.sample.common.AndroidInterface{ *; }
+-keepclassmembers class com.xuexiang.xuidemo.fragment.expands.webview.AndroidInterface{ *; }
 ```
