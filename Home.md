@@ -27,6 +27,7 @@
 * [PopupWindow](https://github.com/xuexiangjys/XUI/wiki/PopupWindow)
 * [Progress](https://github.com/xuexiangjys/XUI/wiki/Progress)
 * [SearchView](https://github.com/xuexiangjys/XUI/wiki/SearchView)
+* [SlideBack](https://github.com/xuexiangjys/XUI/wiki/SlideBack)
 * [Spinner](https://github.com/xuexiangjys/XUI/wiki/Spinner)
 * [StateLayout](https://github.com/xuexiangjys/XUI/wiki/StateLayout)
 * [TabBar](https://github.com/xuexiangjys/XUI/wiki/TabBar)

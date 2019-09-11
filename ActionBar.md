@@ -46,4 +46,4 @@ tb_leftText | string | / | 左侧的文字
 tb_titleText | string | / | 标题的文字
 tb_subTitleText | string | / | 副标题的文字
 tb_dividerColor | color | Color.TRANSPARENT | 分割线的颜色
-
+tb_useThemeColor | boolean | true | 标题栏背景色是否使用主题颜色
