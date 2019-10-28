@@ -124,4 +124,4 @@ civ_guidelines | enum | onTouch(1) | 网格线的显示方式
 civ_fixAspectRatio | boolean | false | 是否是固定比例裁剪
 civ_aspectRatioX | integer | 1 | 宽度比例
 civ_aspectRatioY | integer | 1 | 高度比例
-civ_imageResource | reference | / | 高度比例
+civ_imageResource | reference | / | 裁剪图片的资源
