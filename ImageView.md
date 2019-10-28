@@ -64,7 +64,7 @@ riv_is_touch_select_mode_enabled | boolean | true | 图片是否可触摸选中
 
 属性名 | 类型 | 默认值 | 备注
 :-|:-:|:-:|:-
-iiv_icon | reference | / | 图标的资源
+iiv_icon_res | reference | / | 图标的资源
 iiv_icon_scale | float | 0.5f | 图标缩放的比例
 iiv_is_show | boolean | true | 图标是否显示
 
@@ -102,4 +102,26 @@ PreviewBuilder.from(getActivity())
     .start();
 ```
 
+### CropImageView
 
+> 支持进行图片裁剪的控件。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.imageview.crop.CropImageView
+    android:id="@+id/crop_image_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:civ_imageResource="@null" />
+```
+
+* 属性表: (CropImageView)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+civ_guidelines | enum | onTouch(1) | 网格线的显示方式
+civ_fixAspectRatio | boolean | false | 是否是固定比例裁剪
+civ_aspectRatioX | integer | 1 | 宽度比例
+civ_aspectRatioY | integer | 1 | 高度比例
+civ_imageResource | reference | / | 高度比例

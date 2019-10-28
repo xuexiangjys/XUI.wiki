@@ -34,6 +34,7 @@ tcv_selectedTextColor | reference | Color.WHITE | 选中的文字颜色
 tcv_unselectedColor | reference | Color.TRANSPARENT | 没选中的背景颜色
 tcv_selectedColor | reference | #299EE3 | 选中的背景颜色
 tcv_strokeWidth | dimension | 1dp | 边框宽度
+tcv_item_padding | dimension | -1 | 选项间的间距
 tcv_items | reference | / | 选项卡中展示的内容
 tcv_values | reference | / | 选项卡中选中的内容
 tcv_equalWidth | boolean | false | 是否等宽显示

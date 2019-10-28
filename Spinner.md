@@ -36,6 +36,7 @@ ms_dropdown_max_height | dimension | 0 | 下拉框 下拉条目最大的高度
 ms_dropdown_height | dimension | wrap_content(fill_parent、match_parent） | 拉框 下拉条目的样式
 ms_dropdown_bg | reference | / | 下拉框 下拉条目的背景
 ms_in_dialog | boolean | false | 是否使用在dialog中
+ms_pop_anim_style | reference | / | 弹出窗的动画样式
 
 #### 常用方法
 
@@ -92,6 +93,8 @@ es_dropdown_bg | reference | R.drawable.ms_drop_down_bg_radius | 下拉框 下�
 es_enable | boolean | true | 下拉输入框是否可编辑
 es_maxLength | integer | / | 下拉框输入可输入的最大字符长度
 es_maxEms | integer | / | 下拉框输入可输入的最大字符宽度
+es_popAnimStyle | reference | / | 弹出窗的动画样式
+
 
 #### 常用方法
 

@@ -28,6 +28,7 @@
 ftl_check_mode | enum | none(single,multi) | 选择的模式
 ftl_entries | reference | ／ | 默认的流布局内容
 ftl_selecteds | reference | none(single,multi) | 默认选中索引的集合
+ftl_single_cancelable | boolean | false | 单选模式下选中是否可取消
 
 #### 常用方法
 

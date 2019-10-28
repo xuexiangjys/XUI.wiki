@@ -219,6 +219,7 @@ mlet_contentTextSize | dimension | 14sp | 输入框文字的大小
 mlet_contentTextColor | color | R.attr.xui_config_color_input_text | 输入框文字的颜色
 mlet_contentViewHeight | dimension | 140dp | 输入框的高度
 mlet_showSurplusNumber | boolean | false | 统计数字显示剩余数目
+mlet_isFixHeight | boolean | true | 输入框的高度是否是固定高度
 
 ### VerifyCodeEditText
 
