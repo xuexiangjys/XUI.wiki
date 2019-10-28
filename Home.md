@@ -52,3 +52,4 @@
 * [悬浮窗](https://github.com/xuexiangjys/XUI/wiki/%E6%82%AC%E6%B5%AE%E7%AA%97)
 * [图表](https://github.com/xuexiangjys/XUI/wiki/%E5%9B%BE%E8%A1%A8)
 * [日历](https://github.com/xuexiangjys/XUI/wiki/%E6%97%A5%E5%8E%86)
+* [字体图标](https://github.com/xuexiangjys/XUI/wiki/%E5%AD%97%E4%BD%93%E5%9B%BE%E6%A0%87)
