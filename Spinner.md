@@ -107,3 +107,38 @@ es_popAnimStyle | reference | / | 弹出窗的动画样式
 * 设置下拉框适配器：setAdapter(BaseEditSpinnerAdapter adapter)
 * 设置输入框是否可以编辑：setEnabled(boolean enabled)
 * 设置输入框输入的类型：setInputType(int type)
+
+
+### DropDownMenu
+
+> 可自定义布局的下拉选择菜单。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.spinner.DropDownMenu
+    android:id="@+id/ddm_content"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
+```
+
+* 属性表: (ExpandableLayout)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+ddm_contentLayoutId | reference | / | 下拉选择菜单的内容布局
+ddm_dividerColor | color | R.attr.xui_config_color_separator_dark | 菜单垂直分割线的颜色
+ddm_dividerWidth | dimension | 0.5dp | 菜单垂直分割线的宽度
+ddm_dividerMargin | dimension | 10dp | 菜单垂直分割线的Margin
+ddm_underlineColor | color | R.attr.xui_config_color_separator_light | 菜单底线的颜色
+ddm_underlineHeight | dimension | 1dp | 菜单底线的高度
+ddm_maskColor | color | #88888888 | 半透明遮罩颜色
+ddm_menuTextSize | dimension | 14sp | 菜单文字的字体大小
+ddm_menuTextPaddingHorizontal | dimension | 5dp | 菜单文字水平padding
+ddm_menuTextPaddingVertical | dimension | 12dp | 菜单文字垂直padding
+ddm_menuTextSelectedColor | color | R.attr.colorAccent | 菜单文字选中的颜色
+ddm_menuTextUnselectedColor | color | R.attr.xui_config_color_content_text | 菜单文字未选中的颜色
+ddm_menuSelectedIcon | reference | R.drawable.ddm_ic_arrow_up | 菜单选择时的图标
+ddm_menuUnselectedIcon | reference | R.drawable.ddm_ic_arrow_down | 菜单未选择时的图标
+ddm_menuBackgroundColor | color | Color.WHITE | 菜单的背景颜色
+ddm_menuHeightPercent | float | 0.5 | 选择菜单的高度/屏幕高度 占比
