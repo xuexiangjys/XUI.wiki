@@ -253,3 +253,118 @@ backgroundTint | color | 默认使用theme中colorAccent的颜色 |  按钮的�
 borderWidth | dimension | 0dp | 边框的宽度
 fabSize | enum | Normal（mini） | 设置按钮大小
 rippleColor | color | Color.TRANSPARENT | 设置点击时的背景颜色
+
+
+### SwitchIconView
+
+> 可切换图标状态的按钮。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.SwitchIconView
+    android:id="@+id/switchIconView3"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:padding="8dp"
+    app:siv_disabled_alpha=".5"
+    app:siv_disabled_color="#dadada"
+    app:siv_enabled="false"
+    app:siv_tint_color="#ffb700"
+    app:srcCompat="@drawable/ic_camera" />
+```
+
+* 属性表: (SwitchIconView)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+siv_tint_color | color | R.attr.colorAccent |  填充颜色
+siv_animation_duration | integer | 300ms | 动画持续时间
+siv_disabled_alpha | float | 0.5 | 不可点击时的透明度
+siv_disabled_color | color | / | 不可点击时的填充颜色
+siv_enabled | boolean | true | 是否可点击
+siv_no_dash | boolean | false | 不可点击时是否没有斜杠
+
+### SmoothCheckBox
+
+> 自带切换动画的CheckBox。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.SmoothCheckBox
+    android:id="@+id/scb"
+    android:layout_width="40dp"
+    android:layout_height="40dp"
+    android:layout_margin="5dp"
+    android:paddingTop="10dp"
+    app:scb_color_checked="@color/app_color_theme_1" />
+```
+
+* 属性表: (SmoothCheckBox)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+scb_duration | integer | 300ms |  切换动画的持续时间
+scb_stroke_width | dimension | 宽度的10分之一 | 未选中时边框宽度
+scb_color_tick | color | Color.WHITE | 对勾颜色
+scb_color_checked | color | R.attr.colorAccent | 选中时的填充颜色
+scb_color_unchecked | color | Color.WHITE | 未选中时的填充颜色
+scb_color_unchecked_stroke | color | #DFDFDF | 未选中时边框颜色
+
+### ShineButton
+
+> 增强效果的按钮，自带闪烁的点击特效。
+
+* 使用案例
+
+```
+<com.xuexiang.xui.widget.button.shinebutton.ShineButton
+    android:id="@+id/shine_button"
+    android:layout_width="30dp"
+    android:layout_height="30dp"
+    android:layout_gravity="center"
+    app:sb_checked_color="#f26d7d"
+    app:sb_icon_image="@drawable/ic_heart"
+    app:sb_normal_color="@android:color/darker_gray" />
+    
+<com.xuexiang.xui.widget.button.shinebutton.ShineButton
+    android:id="@+id/shine_button_1"
+    android:layout_width="30dp"
+    android:layout_height="30dp"
+    android:layout_gravity="center"
+    android:src="@android:color/darker_gray"
+    app:sb_allow_random_color="false"
+    app:sb_big_shine_color="#FF6666"
+    app:sb_checked_color="#FF6666"
+    app:sb_click_animation_duration="200"
+    app:sb_enable_flashing="false"
+    app:sb_icon_image="@drawable/ic_like"
+    app:sb_normal_color="@android:color/darker_gray"
+    app:sb_shine_animation_duration="1500"
+    app:sb_shine_count="15"
+    app:sb_shine_distance_multiple="1.5"
+    app:sb_shine_turn_angle="10"
+    app:sb_small_shine_color="#CC9999"
+    app:sb_small_shine_offset_angle="20" />
+```
+
+* 属性表: (ShineButton)
+
+属性名 | 类型 | 默认值 | 备注
+:-|:-:|:-:|:-
+sb_normal_color | color | #AAAAAA |  未选中时的填充颜色
+sb_checked_color | color | R.attr.colorAccent | 选中时的填充颜色
+sb_allow_random_color | boolean | false | 是否使用随机颜色
+sb_shine_animation_duration | integer | 1500ms | 发散动画持续的时间
+sb_click_animation_duration | integer | 200ms | 点击动画持续的时间
+sb_enable_flashing | boolean | false | 是否开启闪烁
+sb_shine_distance_multiple | float | 1.5 | 发散距离的倍数，必须大于1
+sb_shine_count | integer | 7 | 发散点的数量
+sb_shine_size | dimension | 按钮宽度的一半 | 发散点起始的大小
+sb_shine_turn_angle | float | 20 | 发散点的转角度数
+sb_small_shine_offset_angle | float | 20 | 小发散点的偏移角度
+sb_small_shine_color | color | #666666 | 小发散点的颜色
+sb_big_shine_color | color | 选中时的填充颜色 | 大发散点的颜色
+sb_icon_image ｜ reference ｜ / ｜ 图标资源

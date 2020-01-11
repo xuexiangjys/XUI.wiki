@@ -182,7 +182,7 @@ pet_isAsteriskStyle | boolean | false | 密码输入框文字的样式是否是�
 vet_regexp | string | / | 校验的正则表达式
 vet_errorMessage | string | / | 校验不通过的提示信息
 vet_autoValidate | boolean | false | 是否自动校验
-vet_show_errorIcon | boolean | true | 是否显示出错图标
+vet_showErrorIcon | boolean | true | 是否显示出错图标
 vet_errorIcon | reference | R.drawable.ic_default_tip_btn | 出错提示的图片资源
 vet_errorIconSize | dimension | 0 | 出错提示的图片尺寸
 vet_tipPosition | enum | right(left,top,bottom) | 出错提示显示的位置
