@@ -367,4 +367,4 @@ sb_shine_turn_angle | float | 20 | 发散点的转角度数
 sb_small_shine_offset_angle | float | 20 | 小发散点的偏移角度
 sb_small_shine_color | color | #666666 | 小发散点的颜色
 sb_big_shine_color | color | 选中时的填充颜色 | 大发散点的颜色
-sb_icon_image ｜ reference ｜ / ｜ 图标资源
+sb_icon_image | reference | / | 图标资源
