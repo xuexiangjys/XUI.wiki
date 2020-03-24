@@ -8,7 +8,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/xuipopup.png)
+![](./wiki/xuipopup.png)
 
 * 使用案例
 
@@ -50,7 +50,7 @@ mNormalPopup.show(v);
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/xuilistpopup.png)
+![](./wiki/xuilistpopup.png)
 
 * 使用案例
 
@@ -102,7 +102,7 @@ mListPopup.show(v);
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/xuisimplepopup.png)
+![](./wiki/xuisimplepopup.png)
 
 * 使用案例
 
@@ -211,7 +211,7 @@ void showAsDropDown(View anchor, int offsetX, int offsetY)；
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/viewtooltip.png)
+![](./wiki/viewtooltip.png)
 
 * 使用案例
 
@@ -277,7 +277,7 @@ ViewTooltip
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/cookiebar.png)
+![](./wiki/cookiebar.png)
 
 * 使用案例
 

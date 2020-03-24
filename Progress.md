@@ -4,7 +4,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/materialprogressbar.png)
+![](./wiki/materialprogressbar.png)
 
 * 使用案例
 
@@ -97,7 +97,7 @@ lvl_message | string | “数据加载中...” | loading提示信息
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/miniloadingview.png)
+![](./wiki/miniloadingview.png)
 
 * 使用案例
 
@@ -121,7 +121,7 @@ mlv_loading_view_color | color | Color.WHITE | loading控件的颜色
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/circleprogressview.png)
+![](./wiki/circleprogressview.png)
 
 * 使用案例
 
@@ -179,7 +179,7 @@ cpv_scaleZone_padding | dimension | 16dp | 指示条的padding
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/horizontalprogressview.png)
+![](./wiki/horizontalprogressview.png)
 
 * 使用案例
 
@@ -225,7 +225,7 @@ hpv_text_movedEnable | boolean | true | 设置进度值是否跟随控件动画�
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/ratingbar.png)
+![](./wiki/ratingbar.png)
 
 * 使用案例
 

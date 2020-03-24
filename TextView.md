@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/supertextview1.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/supertextview2.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/supertextview3.png) &emsp; ![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/supertextview4.png)
+![](./wiki/supertextview1.png) &emsp; ![](./wiki/supertextview2.png) &emsp; ![](./wiki/supertextview3.png) &emsp; ![](./wiki/supertextview4.png)
 
 * 使用案例
 
@@ -160,7 +160,7 @@ mq_animOut | reference | R.anim.marquee_top_out | 退出动画的样式资源
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/marqueeview.gif)
+![](./wiki/marqueeview.gif)
 
 * 使用案例
 
@@ -235,7 +235,7 @@ mtv_isAutoDisplay | boolean | false | 控件是否自动显示与隐藏（根据
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/expandabletextview.png)
+![](./wiki/expandabletextview.png)
 
 * 使用案例
 
@@ -294,7 +294,7 @@ etv_collapseDrawable | reference | / | 收缩箭头的资源
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/labview.png)
+![](./wiki/labview.png)
 
 * 使用案例
 
@@ -365,7 +365,7 @@ label_orientation | enum | LEFT_TOP | 标签的对齐方式
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/badgeview.png)
+![](./wiki/badgeview.png)
 
 * 使用案例
 

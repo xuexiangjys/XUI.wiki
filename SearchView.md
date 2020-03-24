@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/materialsearchview.png)
+![](./wiki/materialsearchview.png)
 
 * 使用案例
 

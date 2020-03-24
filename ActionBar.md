@@ -4,7 +4,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/actionbar.png)
+![](./wiki/actionbar.png)
 
 * 使用案例
 

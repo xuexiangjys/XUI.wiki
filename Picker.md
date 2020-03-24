@@ -6,9 +6,9 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/timepicker1.png)
+![](./wiki/timepicker1.png)
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/timepicker2.png)
+![](./wiki/timepicker2.png)
 
 * 使用案例
 
@@ -57,7 +57,7 @@ mTimePicker = new TimePickerBuilder(getContext(), new OnTimeSelectListener() {
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/optionspicker.png)
+![](./wiki/optionspicker.png)
 
 * 使用案例
 
@@ -91,7 +91,7 @@ pvOptions.show();
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/photopicker.png)
+![](./wiki/photopicker.png)
 
 * 使用案例
 
@@ -126,7 +126,7 @@ implementation 'com.github.xuexiangjys:PhotoPicker:1.0.1'
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/rulerview.png)
+![](./wiki/rulerview.png)
 
 * 使用案例
 
@@ -189,7 +189,7 @@ rv_roundRadius | dimension | 10dp | 圆角大小
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/xrangeslider.png)
+![](./wiki/xrangeslider.png)
 
 * 使用案例
 
@@ -257,7 +257,7 @@ xrs_rulerInterval | enum | twenty | 刻度尺刻度的间隔
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/xseekbar.png)
+![](./wiki/xseekbar.png)
 
 * 使用案例
 

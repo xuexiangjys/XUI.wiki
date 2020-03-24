@@ -7,7 +7,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/radiusimageview.png)
+![](./wiki/radiusimageview.png)
 
 * 使用案例
 
@@ -89,7 +89,7 @@ iiv_is_show | boolean | true | 图标是否显示
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/imagepreview.png)
+![](./wiki/imagepreview.png)
 
 * 使用案例
 

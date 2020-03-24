@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/roundbutton.png)
+![](./wiki/roundbutton.png)
 
 * 使用案例
 
@@ -44,7 +44,7 @@ rb_radiusBottomRight | dimension | 0 | 圆角弧度
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/shadowbutton.png)
+![](./wiki/shadowbutton.png)
 
 * 使用案例
 
@@ -77,7 +77,7 @@ sb_shape_type | enum | rectangle（round） | 按钮的形状
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/buttonview.png)
+![](./wiki/buttonview.png)
 
 * 使用案例
 
@@ -119,7 +119,7 @@ textSelectedTextColor | color | Color.TRANSPARENT | 按钮的文字点击时的�
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/countdownbutton.png)
+![](./wiki/countdownbutton.png)
 
 * 使用案例
 
@@ -149,7 +149,7 @@ cdbt_enableCountDown | boolean | true | 倒计时是否可用
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/switchbutton.png)
+![](./wiki/switchbutton.png)
 
 * 使用案例
 

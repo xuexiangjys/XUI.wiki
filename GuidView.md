@@ -19,7 +19,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/guidecaseview.gif)
+![](./wiki/guidecaseview.gif)
 
 * 使用案例
 

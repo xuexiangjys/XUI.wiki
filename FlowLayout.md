@@ -7,7 +7,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/flowlayout.png)
+![](./wiki/flowlayout.png)
 
 * 使用案例
 

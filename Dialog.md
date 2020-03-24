@@ -6,7 +6,7 @@
 
 * 简单的提示性对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_1.png)
+![](./wiki/dialog_1.png)
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -23,7 +23,7 @@ DialogLoader.getInstance().showTipDialog(...);
 
 * 简单的确认对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_2.png)
+![](./wiki/dialog_2.png)
 
 
 ```
@@ -39,7 +39,7 @@ DialogLoader.getInstance().showConfirmDialog(...);
 
 * 简单带输入的对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_3.png)
+![](./wiki/dialog_3.png)
 
 
 ```
@@ -69,7 +69,7 @@ DialogLoader.getInstance().showInputDialog(...);
 
 * 菜单型对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_4.png)
+![](./wiki/dialog_4.png)
 
 
 ```
@@ -85,7 +85,7 @@ DialogLoader.getInstance().showContextMenuDialog(...);
 
 * 单选对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_5.png)
+![](./wiki/dialog_5.png)
 
 
 ```
@@ -108,7 +108,7 @@ DialogLoader.getInstance().showSingleChoiceDialog(...);
 
 * 多选对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_6.png)
+![](./wiki/dialog_6.png)
 
 
 ```
@@ -133,7 +133,7 @@ new MaterialDialog.Builder(getContext())
 
 * 水平有进度的进度条对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_7.png)
+![](./wiki/dialog_7.png)
 
 
 ```
@@ -159,7 +159,7 @@ new MaterialDialog.Builder(getContext())
 
 * 环形无进度的进度条对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_8.png)
+![](./wiki/dialog_8.png)
 
 
 ```
@@ -176,7 +176,7 @@ new MaterialDialog.Builder(getContext())
 
 * 带图标条目的Dialog
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_9.png)
+![](./wiki/dialog_9.png)
 
 ```
 List<MaterialSimpleListItem> list = new ArrayList<>();
@@ -210,7 +210,7 @@ new MaterialDialog.Builder(getContext()).adapter(adapter, null).show();
 
 * 自定义对话框
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_10.png)
+![](./wiki/dialog_10.png)
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -279,7 +279,7 @@ DialogLoader.getInstance().setIDialogStrategy(...);
 
 #### List形式
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/bottomsheet_list.png)
+![](./wiki/bottomsheet_list.png)
 
 ```
 new BottomSheet.BottomListSheetBuilder(getActivity())
@@ -299,7 +299,7 @@ new BottomSheet.BottomListSheetBuilder(getActivity())
 
 #### Grid形式
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/bottomsheet_grid.png)
+![](./wiki/bottomsheet_grid.png)
 
 ```
 BottomSheet.BottomGridSheetBuilder builder = new BottomSheet.BottomGridSheetBuilder(getActivity());
@@ -325,7 +325,7 @@ BottomSheet.BottomGridSheetBuilder builder = new BottomSheet.BottomGridSheetBuil
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/dialog_loading.png)
+![](./wiki/dialog_loading.png)
 
 * 使用案例
 
@@ -348,7 +348,7 @@ mLoadingDialog = WidgetUtils.getLoadingDialog(getContext())
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/minidialog.png)
+![](./wiki/minidialog.png)
 
 * 使用案例
 

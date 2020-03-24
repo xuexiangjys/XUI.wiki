@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/materialedittext.png)
+![](./wiki/materialedittext.png)
 
 * 使用案例
 
@@ -70,7 +70,7 @@ met_errorMessage | string | / | 校验不通过的提示信息
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/clearbutton.png)
+![](./wiki/clearbutton.png)
 
 * 使用案例
 
@@ -103,7 +103,7 @@ cet_clearIconSize | dimension | 0 | 清除按钮的图片尺寸
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/passwordedittext.png)
+![](./wiki/passwordedittext.png)
 
 * 使用案例
 
@@ -160,7 +160,7 @@ pet_isAsteriskStyle | boolean | false | 密码输入框文字的样式是否是�
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/validatoredittext.png)
+![](./wiki/validatoredittext.png)
 
 * 使用案例
 
@@ -193,7 +193,7 @@ vet_tipPosition | enum | right(left,top,bottom) | 出错提示显示的位置
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/multilineedittext.png)
+![](./wiki/multilineedittext.png)
 
 * 使用案例
 
@@ -227,7 +227,7 @@ mlet_isFixHeight | boolean | true | 输入框的高度是否是固定高度
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/verifycodeedittext.png)
+![](./wiki/verifycodeedittext.png)
 
 * 使用案例
 

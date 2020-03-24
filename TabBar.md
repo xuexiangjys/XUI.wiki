@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/tabcontrolview.png)
+![](./wiki/tabcontrolview.png)
 
 * 使用案例
 
@@ -55,7 +55,7 @@ tcv_defaultSelection | integer | -1 | 默认选中项的索引
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/easyindicator.png)
+![](./wiki/easyindicator.png)
 
 * 使用案例
 
@@ -100,7 +100,7 @@ indicator_vertical_line_color | color | R.attr.xui_config_color_separator_dark |
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/tabsegment.png)
+![](./wiki/tabsegment.png)
 
 * 使用案例
 
@@ -139,7 +139,7 @@ ts_normal_color | color | R.color.xui_config_color_gray_5 | tab未选中时的�
 
 * 演示效果
 
-![](https://github.com/xuexiangjys/XUI/blob/master/art/wiki/verticaltablayout.png)
+![](./wiki/verticaltablayout.png)
 
 * 使用案例
 
