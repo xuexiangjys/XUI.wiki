@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](./wiki/supertextview1.png) &emsp; ![](./wiki/supertextview2.png) &emsp; ![](./wiki/supertextview3.png) &emsp; ![](./wiki/supertextview4.png)
+![supertextview1.png](https://img.rruu.net/image/5f7d87b826a74) &emsp; ![supertextview2.png](https://img.rruu.net/image/5f7d87b82e5ef) &emsp; ![supertextview3.png](https://img.rruu.net/image/5f7d87b830d5f) &emsp; ![supertextview4.png](https://img.rruu.net/image/5f7d87b830f12)
 
 * 使用案例
 
@@ -160,7 +160,7 @@ mq_animOut | reference | R.anim.marquee_top_out | 退出动画的样式资源
 
 * 演示效果
 
-![](./wiki/marqueeview.gif)
+![marqueeview.gif](https://img.rruu.net/image/5f7d876c5f978)
 
 * 使用案例
 
@@ -235,7 +235,7 @@ mtv_isAutoDisplay | boolean | false | 控件是否自动显示与隐藏（根据
 
 * 演示效果
 
-![](./wiki/expandabletextview.png)
+![expandabletextview.png](https://img.rruu.net/image/5f7d87551097a)
 
 * 使用案例
 
@@ -294,7 +294,7 @@ etv_collapseDrawable | reference | / | 收缩箭头的资源
 
 * 演示效果
 
-![](./wiki/labview.png)
+![labview.png](https://img.rruu.net/image/5f7d876bdbdb5)
 
 * 使用案例
 
@@ -365,7 +365,7 @@ label_orientation | enum | LEFT_TOP | 标签的对齐方式
 
 * 演示效果
 
-![](./wiki/badgeview.png)
+![badgeview.png](https://img.rruu.net/image/5f7d85cc2cab1)
 
 * 使用案例
 

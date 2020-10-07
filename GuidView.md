@@ -19,7 +19,7 @@
 
 * 演示效果
 
-![](./wiki/guidecaseview.gif)
+![guidecaseview.gif](https://img.rruu.net/image/5f7d87553ca0d)
 
 * 使用案例
 

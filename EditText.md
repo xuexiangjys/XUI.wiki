@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](./wiki/materialedittext.png)
+![materialedittext.png](https://img.rruu.net/image/5f7d876c2bb94)
 
 * 使用案例
 
@@ -70,7 +70,7 @@ met_errorMessage | string | / | 校验不通过的提示信息
 
 * 演示效果
 
-![](./wiki/clearbutton.png)
+![clearbutton.png](https://img.rruu.net/image/5f7d85cc06dd5)
 
 * 使用案例
 
@@ -103,7 +103,7 @@ cet_clearIconSize | dimension | 0 | 清除按钮的图片尺寸
 
 * 演示效果
 
-![](./wiki/passwordedittext.png)
+![passwordedittext.png](https://img.rruu.net/image/5f7d878b28296)
 
 * 使用案例
 
@@ -160,7 +160,7 @@ pet_isAsteriskStyle | boolean | false | 密码输入框文字的样式是否是�
 
 * 演示效果
 
-![](./wiki/validatoredittext.png)
+![validatoredittext.png](https://img.rruu.net/image/5f7d87c7e664c)
 
 * 使用案例
 
@@ -193,7 +193,7 @@ vet_tipPosition | enum | right(left,top,bottom) | 出错提示显示的位置
 
 * 演示效果
 
-![](./wiki/multilineedittext.png)
+![multilineedittext.png](https://img.rruu.net/image/5f7d876c1de5e)
 
 * 使用案例
 
@@ -227,7 +227,7 @@ mlet_isFixHeight | boolean | true | 输入框的高度是否是固定高度
 
 * 演示效果
 
-![](./wiki/verifycodeedittext.png)
+![verifycodeedittext.png](https://img.rruu.net/image/5f7d87c7e6492)
 
 * 使用案例
 

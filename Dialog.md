@@ -6,7 +6,7 @@
 
 * 简单的提示性对话框
 
-![](./wiki/dialog_1.png)
+![dialog_1.png](https://img.rruu.net/image/5f7d872f26b58)
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -23,7 +23,7 @@ DialogLoader.getInstance().showTipDialog(...);
 
 * 简单的确认对话框
 
-![](./wiki/dialog_2.png)
+![dialog_2.png](https://img.rruu.net/image/5f7d872f38dda)
 
 
 ```
@@ -39,7 +39,7 @@ DialogLoader.getInstance().showConfirmDialog(...);
 
 * 简单带输入的对话框
 
-![](./wiki/dialog_3.png)
+![dialog_3.png](https://img.rruu.net/image/5f7d872f97a09)
 
 
 ```
@@ -69,7 +69,7 @@ DialogLoader.getInstance().showInputDialog(...);
 
 * 菜单型对话框
 
-![](./wiki/dialog_4.png)
+![dialog_4.png](https://img.rruu.net/image/5f7d872fa850f)
 
 
 ```
@@ -85,7 +85,7 @@ DialogLoader.getInstance().showContextMenuDialog(...);
 
 * 单选对话框
 
-![](./wiki/dialog_5.png)
+![dialog_5.png](https://img.rruu.net/image/5f7d87300bdb2)
 
 
 ```
@@ -108,7 +108,7 @@ DialogLoader.getInstance().showSingleChoiceDialog(...);
 
 * 多选对话框
 
-![](./wiki/dialog_6.png)
+![dialog_6.png](https://img.rruu.net/image/5f7d873011de2)
 
 
 ```
@@ -133,7 +133,7 @@ new MaterialDialog.Builder(getContext())
 
 * 水平有进度的进度条对话框
 
-![](./wiki/dialog_7.png)
+![dialog_7.png](https://img.rruu.net/image/5f7d872fc890a)
 
 
 ```
@@ -159,7 +159,7 @@ new MaterialDialog.Builder(getContext())
 
 * 环形无进度的进度条对话框
 
-![](./wiki/dialog_8.png)
+![dialog_8.png](https://img.rruu.net/image/5f7d872fcaff1)
 
 
 ```
@@ -176,7 +176,7 @@ new MaterialDialog.Builder(getContext())
 
 * 带图标条目的Dialog
 
-![](./wiki/dialog_9.png)
+![dialog_9.png](https://img.rruu.net/image/5f7d8754c9637)
 
 ```
 List<MaterialSimpleListItem> list = new ArrayList<>();
@@ -210,7 +210,7 @@ new MaterialDialog.Builder(getContext()).adapter(adapter, null).show();
 
 * 自定义对话框
 
-![](./wiki/dialog_10.png)
+![dialog_10.png](https://img.rruu.net/image/5f7d8754d3be8)
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -280,7 +280,7 @@ DialogLoader.getInstance().setIDialogStrategy(...);
 
 #### List形式
 
-![](./wiki/bottomsheet_list.png)
+![bottomsheet_list.png](https://img.rruu.net/image/5f7d85cc413b8)
 
 ```
 new BottomSheet.BottomListSheetBuilder(getActivity())
@@ -300,7 +300,7 @@ new BottomSheet.BottomListSheetBuilder(getActivity())
 
 #### Grid形式
 
-![](./wiki/bottomsheet_grid.png)
+![bottomsheet_grid.png](https://img.rruu.net/image/5f7d85cc83327)
 
 ```
 BottomSheet.BottomGridSheetBuilder builder = new BottomSheet.BottomGridSheetBuilder(getActivity());
@@ -326,7 +326,7 @@ BottomSheet.BottomGridSheetBuilder builder = new BottomSheet.BottomGridSheetBuil
 
 * 演示效果
 
-![](./wiki/dialog_loading.png)
+![dialog_loading.png](https://img.rruu.net/image/5f7d8754d788a)
 
 * 使用案例
 
@@ -349,7 +349,7 @@ mLoadingDialog = WidgetUtils.getLoadingDialog(getContext())
 
 * 演示效果
 
-![](./wiki/minidialog.png)
+![minidialog.png](https://img.rruu.net/image/5f7d876c157fb)
 
 * 使用案例
 

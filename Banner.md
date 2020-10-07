@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](./wiki/banner.gif)
+![banner.gif](https://img.rruu.net/image/5f7d85d073522)
 
 * 使用案例
 
@@ -80,7 +80,7 @@ bb_indicatorUnselectRes | reference | / | 设置指示器未选中drawable资源
 
 * 演示效果
 
-![](./wiki/bannerlayout.png)
+![bannerlayout.png](https://img.rruu.net/image/5f7d85cd31fd6)
 
 * 使用案例
 

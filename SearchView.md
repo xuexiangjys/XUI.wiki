@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![](./wiki/materialsearchview.png)
+![materialsearchview.png](https://img.rruu.net/image/5f7d876c30405)
 
 * 使用案例
 

@@ -7,7 +7,7 @@
 
 * 演示效果
 
-![](./wiki/radiusimageview.png)
+![radiusimageview.png](https://img.rruu.net/image/5f7d878b52536)
 
 * 使用案例
 
@@ -89,7 +89,7 @@ iiv_is_show | boolean | true | 图标是否显示
 
 * 演示效果
 
-![](./wiki/imagepreview.png)
+![imagepreview.png](https://img.rruu.net/image/5f7d8755243b9)
 
 * 使用案例
 

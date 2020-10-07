@@ -6,9 +6,9 @@
 
 * 演示效果
 
-![](./wiki/timepicker1.png)
+![timepicker1.png](https://img.rruu.net/image/5f7d87b835a25)
 
-![](./wiki/timepicker2.png)
+![timepicker2.png](https://img.rruu.net/image/5f7d87c7bcf0f)
 
 * 使用案例
 
@@ -57,7 +57,7 @@ mTimePicker = new TimePickerBuilder(getContext(), new OnTimeSelectListener() {
 
 * 演示效果
 
-![](./wiki/optionspicker.png)
+![optionspicker.png](https://img.rruu.net/image/5f7d878b1f80e)
 
 * 使用案例
 
@@ -91,7 +91,7 @@ pvOptions.show();
 
 * 演示效果
 
-![](./wiki/photopicker.png)
+![photopicker.png](https://img.rruu.net/image/5f7d878b3fde0)
 
 * 使用案例
 
@@ -126,7 +126,7 @@ implementation 'com.github.xuexiangjys:PhotoPicker:1.0.1'
 
 * 演示效果
 
-![](./wiki/rulerview.png)
+![rulerview.png](https://img.rruu.net/image/5f7d87a0c7641)
 
 * 使用案例
 
@@ -189,7 +189,7 @@ rv_roundRadius | dimension | 10dp | 圆角大小
 
 * 演示效果
 
-![](./wiki/xrangeslider.png)
+![xrangeslider.png](https://img.rruu.net/image/5f7d87c81ef4f)
 
 * 使用案例
 
@@ -257,7 +257,7 @@ xrs_rulerInterval | enum | twenty | 刻度尺刻度的间隔
 
 * 演示效果
 
-![](./wiki/xseekbar.png)
+![xseekbar.png](https://img.rruu.net/image/5f7d87c80a31b)
 
 * 使用案例
 
