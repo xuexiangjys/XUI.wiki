@@ -1,4 +1,4 @@
-![](https://cdn.jsdelivr.net/gh/BugF/IMG/2020/10/05/5f7b2469a6676.png)
+![](https://img.rruu.net/image/5f7d85cab3e43)
 
 > #### 一个简洁而又优雅的Android原生UI框架，解放你的双手！
 
