@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![materialsearchview.png](https://img.rruu.net/image/5f7d876c30405)
+![materialsearchview.png](https://ss.im5i.com/2021/06/14/6tzy1.png)
 
 * 使用案例
 

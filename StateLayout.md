@@ -6,8 +6,8 @@
 
 * 演示效果
 
-![statefullayout1.png](https://img.rruu.net/image/5f7d87a10990f) &emsp; ![statefullayout2.png](https://img.rruu.net/image/5f7d87a109931) &emsp; ![statefullayout3.png](https://img.rruu.net/image/5f7d87a10d6b6) &emsp; ![statefullayout4.png](https://img.rruu.net/image/5f7d87a10ea23)
-![statefullayout5.png](https://img.rruu.net/image/5f7d87a1112c4)
+![statefullayout1.png](https://ss.im5i.com/2021/06/14/6udy4.png) &emsp; ![statefullayout2.png](https://ss.im5i.com/2021/06/14/6ufYW.png) &emsp; ![statefullayout3.png](https://ss.im5i.com/2021/06/14/6ul7G.png) &emsp; ![statefullayout4.png](https://ss.im5i.com/2021/06/14/6uyPz.png)
+![statefullayout5.png](https://ss.im5i.com/2021/06/14/6uBT5.png)
 
 * 使用案例
 
@@ -73,7 +73,7 @@ stf_outAnimation | reference | android.R.anim.fade_out | 退出的动画
 
 * 演示效果
 
-![multiplestatusview1.png](https://img.rruu.net/image/5f7d876c26048) &emsp; ![multiplestatusview2.png](https://img.rruu.net/image/5f7d878b1a67d) &emsp; ![multiplestatusview3.png](https://img.rruu.net/image/5f7d878b1e589) &emsp; ![multiplestatusview4.png](https://img.rruu.net/image/5f7d878b1eb4e)
+![multiplestatusview1.png](https://ss.im5i.com/2021/06/14/6t7eP.png) &emsp; ![multiplestatusview2.png](https://ss.im5i.com/2021/06/14/6tOvD.png) &emsp; ![multiplestatusview3.png](https://ss.im5i.com/2021/06/14/6tkUj.png) &emsp; ![multiplestatusview4.png](https://ss.im5i.com/2021/06/14/6u1iS.png)
 
 * 使用案例
 
@@ -113,9 +113,9 @@ msv_contentView | reference | / | 主内容页面的布局
 
 * 演示效果
 
-![status_loading.png](https://img.rruu.net/image/5f7d87b825607)
-![status_success.png](https://img.rruu.net/image/5f7d87b82667f)
-![status_error.png](https://img.rruu.net/image/5f7d87a0eef85)
+![status_loading.png](https://ss.im5i.com/2021/06/14/6us68.png)
+![status_success.png](https://ss.im5i.com/2021/06/14/6uEbU.png)
+![status_error.png](https://ss.im5i.com/2021/06/14/6uJz6.png)
 
 * 使用案例
 

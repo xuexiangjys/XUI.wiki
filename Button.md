@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![roundbutton.png](https://img.rruu.net/image/5f7d878b3b8e6)
+![roundbutton.png](https://ss.im5i.com/2021/06/14/6uNe3.png)
 
 * 使用案例
 
@@ -44,7 +44,7 @@ rb_radiusBottomRight | dimension | 0 | 圆角弧度
 
 * 演示效果
 
-![shadowbutton.png](https://img.rruu.net/image/5f7d87a0e03e4)
+![shadowbutton.png](https://ss.im5i.com/2021/06/14/6uVQd.png)
 
 * 使用案例
 
@@ -77,7 +77,7 @@ sb_shape_type | enum | rectangle（round） | 按钮的形状
 
 * 演示效果
 
-![buttonview.png](https://img.rruu.net/image/5f7d85cbe8f8a)
+![buttonview.png](https://ss.im5i.com/2021/06/14/6tfG2.png)
 
 * 使用案例
 
@@ -119,7 +119,7 @@ textSelectedTextColor | color | Color.TRANSPARENT | 按钮的文字点击时的�
 
 * 演示效果
 
-![countdownbutton.png](https://img.rruu.net/image/5f7d872f097f4)
+![countdownbutton.png](https://ss.im5i.com/2021/06/14/6tJES.png)
 
 * 使用案例
 
@@ -149,7 +149,7 @@ cdbt_enableCountDown | boolean | true | 倒计时是否可用
 
 * 演示效果
 
-![switchbutton.png](https://img.rruu.net/image/5f7d87b83344d)
+![switchbutton.png](https://ss.im5i.com/2021/06/14/6uH7n.png)
 
 * 使用案例
 

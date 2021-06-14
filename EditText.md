@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![materialedittext.png](https://img.rruu.net/image/5f7d876c2bb94)
+![materialedittext.png](https://ss.im5i.com/2021/06/14/6t8Uw.png)
 
 * 使用案例
 
@@ -70,7 +70,7 @@ met_errorMessage | string | / | 校验不通过的提示信息
 
 * 演示效果
 
-![clearbutton.png](https://img.rruu.net/image/5f7d85cc06dd5)
+![clearbutton.png](https://ss.im5i.com/2021/06/14/6trAD.png)
 
 * 使用案例
 
@@ -103,7 +103,7 @@ cet_clearIconSize | dimension | 0 | 清除按钮的图片尺寸
 
 * 演示效果
 
-![passwordedittext.png](https://img.rruu.net/image/5f7d878b28296)
+![passwordedittext.png](https://ss.im5i.com/2021/06/14/6uQFL.png)
 
 * 使用案例
 
@@ -160,7 +160,7 @@ pet_isAsteriskStyle | boolean | false | 密码输入框文字的样式是否是�
 
 * 演示效果
 
-![validatoredittext.png](https://img.rruu.net/image/5f7d87c7e664c)
+![validatoredittext.png](https://ss.im5i.com/2021/06/14/6uohS.png)
 
 * 使用案例
 
@@ -193,7 +193,7 @@ vet_tipPosition | enum | right(left,top,bottom) | 出错提示显示的位置
 
 * 演示效果
 
-![multilineedittext.png](https://img.rruu.net/image/5f7d876c1de5e)
+![multilineedittext.png](https://ss.im5i.com/2021/06/14/6tpj2.png)
 
 * 使用案例
 
@@ -227,7 +227,7 @@ mlet_isFixHeight | boolean | true | 输入框的高度是否是固定高度
 
 * 演示效果
 
-![verifycodeedittext.png](https://img.rruu.net/image/5f7d87c7e6492)
+![verifycodeedittext.png](https://ss.im5i.com/2021/06/14/6u3BL.png)
 
 * 使用案例
 

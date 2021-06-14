@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![tabcontrolview.png](https://img.rruu.net/image/5f7d87b833645)
+![tabcontrolview.png](https://ss.im5i.com/2021/06/14/6uTVl.png)
 
 * 使用案例
 
@@ -55,7 +55,7 @@ tcv_defaultSelection | integer | -1 | 默认选中项的索引
 
 * 演示效果
 
-![easyindicator.png](https://img.rruu.net/image/5f7d8754d9092)
+![easyindicator.png](https://ss.im5i.com/2021/06/14/6tR14.png)
 
 * 使用案例
 
@@ -100,7 +100,7 @@ indicator_vertical_line_color | color | R.attr.xui_config_color_separator_dark |
 
 * 演示效果
 
-![tabsegment.png](https://img.rruu.net/image/5f7d87b835508)
+![tabsegment.png](https://ss.im5i.com/2021/06/14/6uWT7.png)
 
 * 使用案例
 
@@ -139,7 +139,7 @@ ts_normal_color | color | R.color.xui_config_color_gray_5 | tab未选中时的�
 
 * 演示效果
 
-![verticaltablayout.png](https://img.rruu.net/image/5f7d87c8211e8)
+![verticaltablayout.png](https://ss.im5i.com/2021/06/14/6uInt.png)
 
 * 使用案例
 

@@ -13,13 +13,13 @@
 
 [![蒲公英](https://img.shields.io/badge/downloads-蒲公英-blue.svg)](https://www.pgyer.com/XUIDemo)
 
-![download_pugongying.png](https://img.rruu.net/image/5f7d827de5af4)
+[![download_pugongying.png](https://ss.im5i.com/2021/06/14/65VuP.png)](https://www.pgyer.com/XUIDemo)
 
 * Github下载
 
 [![Github](https://img.shields.io/badge/downloads-Github-blue.svg)](https://github.com/xuexiangjys/XUI/blob/master/apk/xuidemo.apk?raw=true)
 
-![download_github.png](https://img.rruu.net/image/5f7d827d5d755)
+[![download_github.png](https://ss.im5i.com/2021/06/14/65PS2.png)](https://github.com/xuexiangjys/XUI/blob/master/apk/xuidemo.apk?raw=true)
 
 #### 运行Demo程序【推荐】
 
@@ -45,7 +45,7 @@ git clone https://github.com/xuexiangjys/XUI.git
 
 所有的演示页面理论上都是有标题的，有的还有副标题，如题下所示：
 
-![title_1.png](https://img.rruu.net/image/5f7d87c7cd579) &emsp; ![title_2.png](https://img.rruu.net/image/5f7d87c820f35)
+![title_1.png](https://ss.im5i.com/2021/06/14/6uRbD.png) &emsp; ![title_2.png](https://ss.im5i.com/2021/06/14/6uYmj.png)
 
 搜索内容的公式如下:
 
@@ -69,6 +69,6 @@ git clone https://github.com/xuexiangjys/XUI.git
 
 使用Android Studio的全文搜索进行搜索，选择带有`@Page`的类，示例图如下:
 
-![search_title_1.png](https://img.rruu.net/image/5f7d87a12171c) &emsp; ![search_title_2.png](https://img.rruu.net/image/5f7d87a123de8)
+![search_title_1.png](https://ss.im5i.com/2021/06/14/6uGUO.png) &emsp; ![search_title_2.png](https://ss.im5i.com/2021/06/14/6uKiR.png)
 
 选中结果后，该类基本上就是你所需要的示例代码所在的Fragment页面了，接下来的任务就是死抠示例代码的实现逻辑了！

@@ -6,7 +6,7 @@
 
 * 演示效果
 
-![supertextview1.png](https://img.rruu.net/image/5f7d87b826a74) &emsp; ![supertextview2.png](https://img.rruu.net/image/5f7d87b82e5ef) &emsp; ![supertextview3.png](https://img.rruu.net/image/5f7d87b830d5f) &emsp; ![supertextview4.png](https://img.rruu.net/image/5f7d87b830f12)
+![supertextview1.png](https://ss.im5i.com/2021/06/14/6uUmw.png) &emsp; ![supertextview2.png](https://ss.im5i.com/2021/06/14/6utQZ.png) &emsp; ![supertextview3.png](https://ss.im5i.com/2021/06/14/6uuBJ.png) &emsp; ![supertextview4.png](https://ss.im5i.com/2021/06/14/6u5n1.png)
 
 * 使用案例
 
@@ -160,7 +160,7 @@ mq_animOut | reference | R.anim.marquee_top_out | 退出动画的样式资源
 
 * 演示效果
 
-![marqueeview.gif](https://img.rruu.net/image/5f7d876c5f978)
+![marqueeview.gif](https://ss.im5i.com/2021/06/14/6tAZZ.gif)
 
 * 使用案例
 
@@ -235,7 +235,7 @@ mtv_isAutoDisplay | boolean | false | 控件是否自动显示与隐藏（根据
 
 * 演示效果
 
-![expandabletextview.png](https://img.rruu.net/image/5f7d87551097a)
+![expandabletextview.png](https://ss.im5i.com/2021/06/14/6tnRG.png)
 
 * 使用案例
 
@@ -294,7 +294,7 @@ etv_collapseDrawable | reference | / | 收缩箭头的资源
 
 * 演示效果
 
-![labview.png](https://img.rruu.net/image/5f7d876bdbdb5)
+![labview.png](https://ss.im5i.com/2021/06/14/6tiL8.png)
 
 * 使用案例
 
@@ -365,7 +365,7 @@ label_orientation | enum | LEFT_TOP | 标签的对齐方式
 
 * 演示效果
 
-![badgeview.png](https://img.rruu.net/image/5f7d85cc2cab1)
+![badgeview.png](https://ss.im5i.com/2021/06/14/6bHwZ.png)
 
 * 使用案例
 

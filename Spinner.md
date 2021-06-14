@@ -8,7 +8,7 @@
 
 * 演示效果
 
-![materialspinner.png](https://img.rruu.net/image/5f7d876c2de35)
+![materialspinner.png](https://ss.im5i.com/2021/06/14/6t0Rn.png)
 
 * 使用案例
 
@@ -62,7 +62,7 @@ ms_pop_anim_style | reference | / | 弹出窗的动画样式
 
 * 演示效果
 
-![editspinner.png](https://img.rruu.net/image/5f7d8754e6b01)
+![editspinner.png](https://ss.im5i.com/2021/06/14/6tYrW.png)
 
 * 使用案例
 

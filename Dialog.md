@@ -6,7 +6,7 @@
 
 * 简单的提示性对话框
 
-![dialog_1.png](https://img.rruu.net/image/5f7d872f26b58)
+![dialog_1.png](https://ss.im5i.com/2021/06/14/6tcIL.png)
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -23,7 +23,7 @@ DialogLoader.getInstance().showTipDialog(...);
 
 * 简单的确认对话框
 
-![dialog_2.png](https://img.rruu.net/image/5f7d872f38dda)
+![dialog_2.png](https://ss.im5i.com/2021/06/14/6tE1t.png)
 
 
 ```
@@ -39,7 +39,7 @@ DialogLoader.getInstance().showConfirmDialog(...);
 
 * 简单带输入的对话框
 
-![dialog_3.png](https://img.rruu.net/image/5f7d872f97a09)
+![dialog_3.png](https://ss.im5i.com/2021/06/14/6tUrq.png)
 
 
 ```
@@ -69,7 +69,7 @@ DialogLoader.getInstance().showInputDialog(...);
 
 * 菜单型对话框
 
-![dialog_4.png](https://img.rruu.net/image/5f7d872fa850f)
+![dialog_4.png](https://ss.im5i.com/2021/06/14/6tb9m.png)
 
 
 ```
@@ -85,7 +85,7 @@ DialogLoader.getInstance().showContextMenuDialog(...);
 
 * 单选对话框
 
-![dialog_5.png](https://img.rruu.net/image/5f7d87300bdb2)
+![dialog_5.png](https://ss.im5i.com/2021/06/14/6tt4s.png)
 
 
 ```
@@ -108,8 +108,7 @@ DialogLoader.getInstance().showSingleChoiceDialog(...);
 
 * 多选对话框
 
-![dialog_6.png](https://img.rruu.net/image/5f7d873011de2)
-
+![dialog_6.png](https://ss.im5i.com/2021/06/14/6t5KQ.png)
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -133,7 +132,7 @@ new MaterialDialog.Builder(getContext())
 
 * 水平有进度的进度条对话框
 
-![dialog_7.png](https://img.rruu.net/image/5f7d872fc890a)
+![dialog_7.png](https://ss.im5i.com/2021/06/14/6tHH3.png)
 
 
 ```
@@ -159,7 +158,7 @@ new MaterialDialog.Builder(getContext())
 
 * 环形无进度的进度条对话框
 
-![dialog_8.png](https://img.rruu.net/image/5f7d872fcaff1)
+![dialog_8.png](https://ss.im5i.com/2021/06/14/6tjLy.png)
 
 
 ```
@@ -176,7 +175,7 @@ new MaterialDialog.Builder(getContext())
 
 * 带图标条目的Dialog
 
-![dialog_9.png](https://img.rruu.net/image/5f7d8754c9637)
+![dialog_9.png](https://ss.im5i.com/2021/06/14/6tWqO.png)
 
 ```
 List<MaterialSimpleListItem> list = new ArrayList<>();
@@ -210,7 +209,7 @@ new MaterialDialog.Builder(getContext()).adapter(adapter, null).show();
 
 * 自定义对话框
 
-![dialog_10.png](https://img.rruu.net/image/5f7d8754d3be8)
+![dialog_10.png](https://ss.im5i.com/2021/06/14/6tXER.png)
 
 ```
 new MaterialDialog.Builder(getContext())
@@ -280,7 +279,7 @@ DialogLoader.getInstance().setIDialogStrategy(...);
 
 #### List形式
 
-![bottomsheet_list.png](https://img.rruu.net/image/5f7d85cc413b8)
+![bottomsheet_list.png](https://ss.im5i.com/2021/06/14/6tVa7.png)
 
 ```
 new BottomSheet.BottomListSheetBuilder(getActivity())
@@ -300,7 +299,7 @@ new BottomSheet.BottomListSheetBuilder(getActivity())
 
 #### Grid形式
 
-![bottomsheet_grid.png](https://img.rruu.net/image/5f7d85cc83327)
+![bottomsheet_grid.png](https://ss.im5i.com/2021/06/14/6tP9l.png)
 
 ```
 BottomSheet.BottomGridSheetBuilder builder = new BottomSheet.BottomGridSheetBuilder(getActivity());
@@ -326,7 +325,7 @@ BottomSheet.BottomGridSheetBuilder builder = new BottomSheet.BottomGridSheetBuil
 
 * 演示效果
 
-![dialog_loading.png](https://img.rruu.net/image/5f7d8754d788a)
+![dialog_loading.png](https://ss.im5i.com/2021/06/14/6t2Zd.png)
 
 * 使用案例
 
@@ -349,7 +348,7 @@ mLoadingDialog = WidgetUtils.getLoadingDialog(getContext())
 
 * 演示效果
 
-![minidialog.png](https://img.rruu.net/image/5f7d876c157fb)
+![minidialog.png](https://ss.im5i.com/2021/06/14/6tDpl.png)
 
 * 使用案例
 
