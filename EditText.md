@@ -252,6 +252,7 @@ mlet_isFixHeight | boolean | true | 输入框的高度是否是固定高度
 :-|:-:|:-:|:-
 vcet_number | integer | 4 | 输入框的数量
 vcet_width | dimension | 21dp | 每一个输入框的宽度
+vcet_is_divide_equally | boolean | false | 平分每个输入框的宽度。如果为true，vcet_width值将失效
 vcet_divider | reference | / | 输入框之间的分割线
 vcet_text_color | color | Color.BLACK | 输入框文字颜色
 vcet_text_size | dimension | 16sp | 输入框文字大小

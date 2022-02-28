@@ -81,6 +81,7 @@ mEasyIndicator.setViewPager(mViewPager, mPagerAdapter);
 :-|:-:|:-:|:-
 indicator_width | dimension | -1(MATCH_PARENT) | 指示器的宽度
 indicator_height | dimension | 45px | 指示器的高度
+indicator_background | reference | Color.WHITE | 指示器(整个Tab）的背景资源
 indicator_textSize | dimension | 14px | 指示器文字的大小
 indicator_select_textSize | dimension | 14px | 指示器选中时文字的大小
 indicator_selected_color | color | R.attr.colorAccent | 指示器选中时的背景颜色
