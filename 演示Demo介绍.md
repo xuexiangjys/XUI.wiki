@@ -14,7 +14,7 @@
 
 项目结构如下图：
 
-![project_structure.png](https://ss.im5i.com/2021/06/14/6uCpm.png)
+![](./wiki/project_structure.png)
 
 ### Demo下载
 
@@ -24,10 +24,10 @@
 
 [![蒲公英](https://img.shields.io/badge/downloads-蒲公英-blue.svg)](https://www.pgyer.com/XUIDemo)
 
-[![download_pugongying.png](https://ss.im5i.com/2021/06/14/65VuP.png)](https://www.pgyer.com/XUIDemo)
+[![download_pugongying.png](./wiki/download_pugongying.png)](https://www.pgyer.com/XUIDemo)
 
 #### Github下载
 
 [![Github](https://img.shields.io/badge/downloads-Github-blue.svg)](https://github.com/xuexiangjys/XUI/blob/master/apk/xuidemo.apk?raw=true)
 
-[![download_github.png](https://ss.im5i.com/2021/06/14/65PS2.png)](https://github.com/xuexiangjys/XUI/blob/master/apk/xuidemo.apk?raw=true)
+[![download_github.png](./wiki/download_github.png)](https://github.com/xuexiangjys/XUI/blob/master/apk/xuidemo.apk?raw=true)

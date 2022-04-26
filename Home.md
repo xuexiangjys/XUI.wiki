@@ -1,4 +1,4 @@
-![](https://ss.im5i.com/2021/06/14/6btuU.png)
+![](./wiki/app_logo_xui.png)
 
 > #### 一个简洁而又优雅的Android原生UI框架，解放你的双手！
 

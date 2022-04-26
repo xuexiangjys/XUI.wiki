@@ -4,7 +4,7 @@
 
 * 演示效果
 
-![actionbar.png](https://ss.im5i.com/2021/06/14/6bu8w.png)
+![actionbar.png](./wiki/actionbar.png)
 
 * 使用案例
 

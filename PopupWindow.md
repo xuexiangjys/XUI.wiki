@@ -8,7 +8,7 @@
 
 * 演示效果
 
-![xuipopup.png](https://ss.im5i.com/2021/06/14/6uLN3.png)
+![](./wiki/xuipopup.png)
 
 * 使用案例
 
@@ -50,7 +50,7 @@ mNormalPopup.show(v);
 
 * 演示效果
 
-![xuilistpopup.png](https://ss.im5i.com/2021/06/14/6u80Q.png)
+![](./wiki/xuilistpopup.png)
 
 * 使用案例
 
@@ -102,7 +102,7 @@ mListPopup.show(v);
 
 * 演示效果
 
-![xuisimplepopup.png](https://ss.im5i.com/2021/06/14/6uety.png)
+![](./wiki/xuisimplepopup.png)
 
 * 使用案例
 
@@ -211,7 +211,7 @@ void showAsDropDown(View anchor, int offsetX, int offsetY)；
 
 * 演示效果
 
-![viewtooltip.png](https://ss.im5i.com/2021/06/14/6uZMq.png)
+![](./wiki/viewtooltip.png)
 
 * 使用案例
 
@@ -277,7 +277,7 @@ ViewTooltip
 
 * 演示效果
 
-![cookiebar.png](https://ss.im5i.com/2021/06/14/6tBqj.png)
+![](./wiki/cookiebar.png)
 
 * 使用案例
 

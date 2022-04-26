@@ -6,8 +6,8 @@
 
 * 演示效果
 
-![statefullayout1.png](https://ss.im5i.com/2021/06/14/6udy4.png) &emsp; ![statefullayout2.png](https://ss.im5i.com/2021/06/14/6ufYW.png) &emsp; ![statefullayout3.png](https://ss.im5i.com/2021/06/14/6ul7G.png) &emsp; ![statefullayout4.png](https://ss.im5i.com/2021/06/14/6uyPz.png)
-![statefullayout5.png](https://ss.im5i.com/2021/06/14/6uBT5.png)
+![](./wiki/statefullayout1.png) &emsp; ![](./wiki/statefullayout2.png) &emsp; ![](./wiki/statefullayout3.png) &emsp; ![](./wiki/statefullayout4.png)
+![](./wiki/statefullayout5.png)
 
 * 使用案例
 
@@ -73,7 +73,7 @@ stf_outAnimation | reference | android.R.anim.fade_out | 退出的动画
 
 * 演示效果
 
-![multiplestatusview1.png](https://ss.im5i.com/2021/06/14/6t7eP.png) &emsp; ![multiplestatusview2.png](https://ss.im5i.com/2021/06/14/6tOvD.png) &emsp; ![multiplestatusview3.png](https://ss.im5i.com/2021/06/14/6tkUj.png) &emsp; ![multiplestatusview4.png](https://ss.im5i.com/2021/06/14/6u1iS.png)
+![](./wiki/multiplestatusview1.png) &emsp; ![](./wiki/multiplestatusview2.png) &emsp; ![](./wiki/multiplestatusview3.png) &emsp; ![](./wiki/multiplestatusview4.png)
 
 * 使用案例
 
@@ -113,9 +113,9 @@ msv_contentView | reference | / | 主内容页面的布局
 
 * 演示效果
 
-![status_loading.png](https://ss.im5i.com/2021/06/14/6us68.png)
-![status_success.png](https://ss.im5i.com/2021/06/14/6uEbU.png)
-![status_error.png](https://ss.im5i.com/2021/06/14/6uJz6.png)
+![](./wiki/status_loading.png)
+![](./wiki/status_success.png)
+![](./wiki/status_error.png)
 
 * 使用案例
 

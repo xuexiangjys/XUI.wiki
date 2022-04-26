@@ -7,7 +7,7 @@
 
 * 演示效果
 
-![flowlayout.png](https://ss.im5i.com/2021/06/14/6to4z.png)
+![](./wiki/flowlayout.png)
 
 * 使用案例
 
