@@ -199,6 +199,7 @@ mTvMarquee.startSimpleRoll(datas);
 :-|:-:|:-:|:-
 mtv_isAutoFit | boolean | false | 尺寸是否自适应
 mtv_isAutoDisplay | boolean | false | 控件是否自动显示与隐藏（根据显示数量）
+mtv_entries | reference | / | 控件默认需要显示的内容
 
 #### 常用方法
 
